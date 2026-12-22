@@ -1,0 +1,540 @@
+Indicator Code,observations,countries,first_year,last_year,share,Indicator Name,Topic
+DC.DAC.DNKL.CD,2945,140,1990,2023,0.39915966386554624,"Net bilateral aid flows from DAC donors, Denmark (current US$)",Economic Policy & Debt: Official development assistance
+SH.STA.SMSS.UR.ZS,2945,124,2000,2023,0.39915966386554624,"People using safely managed sanitation services, urban (% of urban population)",Health: Disease prevention
+SE.PRM.UNER.MA,2928,198,1990,2023,0.3968555164001084,"Children out of school, primary, male",Education: Participation
+SE.PRM.UNER.FE,2928,198,1990,2023,0.3968555164001084,"Children out of school, primary, female",Education: Participation
+SE.PRM.UNER.FE.ZS,2916,198,1990,2023,0.39522905936568176,"Children out of school, female (% of female primary school age)",Education: Participation
+SE.PRM.UNER.MA.ZS,2916,198,1990,2023,0.39522905936568176,"Children out of school, male (% of male primary school age)",Education: Participation
+SH.STA.BRTC.ZS,2909,204,1990,2022,0.39428029276226617,Births attended by skilled health staff (% of total),Health: Reproductive health
+DT.NFL.UNTA.CD,2895,177,1990,2008,0.39238275955543506,"Net official flows from UN agencies, UNTA (current US$)",Economic Policy & Debt: Official development assistance
+DC.DAC.IRLL.CD,2885,153,1990,2023,0.39102737869341286,"Net bilateral aid flows from DAC donors, Ireland (current US$)",Economic Policy & Debt: Official development assistance
+SE.SEC.UNER.LO.ZS,2872,193,1990,2023,0.38926538357278395,Adolescents out of school (% of lower secondary school age),Education: Participation
+DT.NFL.RDBC.CD,2864,97,1990,2023,0.38818107888316616,"Net financial flows, RDB concessional (NFL, current US$)",Economic Policy & Debt: External debt: Net flows
+DT.NFL.MIBR.CD,2826,114,1990,2023,0.3830306316074817,"Net financial flows, IBRD (NFL, current US$)",Economic Policy & Debt: External debt: Net flows
+AG.CON.FERT.PT.ZS,2789,106,1990,2023,0.37801572241799947,Fertilizer consumption (% of fertilizer production),Environment: Agricultural production
+IC.BUS.NDNS.ZS,2777,183,2006,2023,0.37638926538357276,"New business density (new registrations per 1,000 people ages 15-64)",Private Sector & Trade: Business environment
+IC.BUS.NREG,2777,183,2006,2023,0.37638926538357276,New businesses registered (number),Private Sector & Trade: Business environment
+SE.SEC.ENRL.TC.ZS,2749,197,1990,2019,0.37259419896991053,"Pupil-teacher ratio, secondary",Education: Inputs
+DT.NFL.WFPG.CD,2728,129,1990,2023,0.3697478991596639,"Net official flows from UN agencies, WFP (current US$)",Economic Policy & Debt: Official development assistance
+DC.DAC.LUXL.CD,2707,144,1990,2023,0.3669015993494172,"Net bilateral aid flows from DAC donors, Luxembourg (current US$)",Economic Policy & Debt: Official development assistance
+DT.NFL.PCBO.CD,2696,112,1990,2023,0.36541068040119273,"Commercial banks and other lending (PPG + PNG) (NFL, current US$)",Economic Policy & Debt: External debt: Net flows
+DT.NFL.PCBK.CD,2696,112,1990,2023,0.36541068040119273,"PPG, commercial banks (NFL, current US$)",Economic Policy & Debt: External debt: Net flows
+DT.NFL.UNCR.CD,2666,134,1990,2023,0.36134453781512604,"Net official flows from UN agencies, UNHCR (current US$)",Economic Policy & Debt: Official development assistance
+VC.IHR.PSRC.MA.P5,2666,148,1990,2023,0.36134453781512604,"Intentional homicides, male (per 100,000 male)",Public Sector: Conflict & fragility
+SE.PRM.PRSL.MA.ZS,2643,183,1990,2023,0.35822716183247494,"Persistence to last grade of primary, male (% of cohort)",Education: Efficiency
+SE.PRM.PRSL.FE.ZS,2643,183,1990,2023,0.35822716183247494,"Persistence to last grade of primary, female (% of cohort)",Education: Efficiency
+SE.TER.TCHR.FE.ZS,2637,189,1990,2023,0.3574139333152616,"Tertiary education, academic staff (% female)",Education: Inputs
+IS.SHP.GCNW.XQ,2628,169,2006,2021,0.35619409053944157,Liner shipping connectivity index (maximum value in 2004 = 100),Infrastructure: Transportation
+DT.NFL.RDBN.CD,2619,102,1990,2023,0.3549742477636216,"Net financial flows, RDB nonconcessional (NFL, current US$)",Economic Policy & Debt: External debt: Net flows
+VC.IHR.PSRC.FE.P5,2606,151,1990,2023,0.35321225264299266,"Intentional homicides, female (per 100,000 female)",Public Sector: Conflict & fragility
+CM.MKT.LDOM.NO,2579,106,1990,2023,0.3495527243155327,"Listed domestic companies, total",Financial Sector: Capital markets
+TX.VAL.TECH.CD,2574,187,2007,2023,0.34887503388452157,High-technology exports (current US$),Infrastructure: Technology
+GC.REV.SOCL.CN,2572,119,1990,2023,0.3486039577121171,Social contributions (current LCU),Public Sector: Government finance: Revenue
+SE.PRM.PRS5.ZS,2562,173,1990,2023,0.34724857685009486,"Persistence to grade 5, total (% of cohort)",Education: Efficiency
+TX.VAL.TECH.MF.ZS,2557,187,2007,2023,0.3465708864190838,High-technology exports (% of manufactured exports),Infrastructure: Technology
+GC.REV.SOCL.ZS,2556,119,1990,2023,0.34643534833288153,Social contributions (% of revenue),Public Sector: Government finance: Revenue
+SE.SEC.ENRL.LO.TC.ZS,2533,185,1990,2023,0.3433179723502304,"Pupil-teacher ratio, lower secondary",Education: Inputs
+SH.MLR.INCD.P3,2527,107,2000,2023,0.3425047438330171,"Incidence of malaria (per 1,000 population at risk)",Health: Risk factors
+DC.DAC.NZLL.CD,2520,141,1990,2023,0.3415559772296015,"Net bilateral aid flows from DAC donors, New Zealand (current US$)",Economic Policy & Debt: Official development assistance
+SH.H2O.SMDW.UR.ZS,2483,104,2000,2023,0.3365410680401193,"People using safely managed drinking water services, urban (% of urban population)",Health: Disease prevention
+CM.MKT.TRAD.CD,2459,106,1990,2023,0.33328815397126593,"Stocks traded, total value (current US$)",Financial Sector: Capital markets
+CM.MKT.TRAD.GD.ZS,2459,106,1990,2023,0.33328815397126593,"Stocks traded, total value (% of GDP)",Financial Sector: Capital markets
+GC.LBL.TOTL.CN,2447,146,1990,2023,0.3316616969368393,"Net incurrence of liabilities, total (current LCU)",Public Sector: Government finance: Deficit & financing
+GC.LBL.TOTL.GD.ZS,2446,146,1990,2023,0.331526158850637,"Net incurrence of liabilities, total (% of GDP)",Public Sector: Government finance: Deficit & financing
+GB.XPD.RSDV.GD.ZS,2444,156,1996,2023,0.33125508267823256,Research and development expenditure (% of GDP),Infrastructure: Technology
+SM.POP.FDIP,2438,187,2010,2023,0.33044185416101923,Forcibly displaced people,Social Protection & Labor: Migration
+SE.TER.ENRL.TC.ZS,2437,191,1990,2019,0.33030631607481703,"Pupil-teacher ratio, tertiary",Education: Inputs
+GC.AST.TOTL.CN,2436,146,1990,2023,0.3301707779886148,Net acquisition of financial assets (current LCU),Public Sector: Government finance: Deficit & financing
+GC.AST.TOTL.GD.ZS,2435,146,1990,2023,0.33003523990241257,Net acquisition of financial assets (% of GDP),Public Sector: Government finance: Deficit & financing
+NY.TRF.NCTR.KN,2430,129,1990,2013,0.32935754947140145,Net secondary income (net current transfers from abroad) (constant LCU),Economic Policy & Debt: National accounts: Local currency at constant prices: Aggregate indicators
+DT.NFL.PROP.CD,2405,111,1990,2023,0.3259690973163459,"PPG, other private creditors (NFL, current US$)",Economic Policy & Debt: External debt: Net flows
+DT.DOD.DPNG.CD,2390,98,1990,2023,0.32393602602331256,"External debt stocks, private nonguaranteed (PNG) (DOD, current US$)",Economic Policy & Debt: External debt: Debt outstanding
+SH.SGR.IRSK.ZS,2389,141,2003,2022,0.3238004879371103,Risk of impoverishing expenditure for surgical care (% of people at risk),Health: Risk factors
+SH.SGR.CRSK.ZS,2389,141,2003,2022,0.3238004879371103,Risk of catastrophic expenditure for surgical care (% of people at risk),Health: Risk factors
+IP.IDS.RSCT,2376,145,1990,2023,0.32203849281648145,"Industrial design applications, resident, by count",Infrastructure: Technology
+SE.SEC.ENRL.UP.TC.ZS,2374,184,1990,2023,0.321767416644077,"Pupil-teacher ratio, upper secondary",Education: Inputs
+IP.IDS.NRCT,2368,143,1990,2023,0.32095418812686366,"Industrial design applications, nonresident, by count",Infrastructure: Technology
+SH.STA.SMSS.RU.ZS,2367,100,2000,2023,0.3208186500406614,"People using safely managed sanitation services, rural (% of rural population)",Health: Disease prevention
+SE.SEC.PROG.ZS,2358,182,1990,2018,0.3195988072648414,Progression to secondary school (%),Education: Efficiency
+SL.UEM.BASC.ZS,2357,187,1990,2023,0.3194632691786392,Unemployment with basic education (% of total labor force with basic education),Social Protection & Labor: Unemployment
+SE.SEC.UNER.LO.FE.ZS,2356,187,1990,2023,0.31932773109243695,"Adolescents out of school, female (% of female lower secondary school age)",Education: Participation
+SE.SEC.UNER.LO.MA.ZS,2350,187,1990,2023,0.3185145025752236,"Adolescents out of school, male (% of male lower secondary school age)",Education: Participation
+SL.UEM.INTM.ZS,2350,189,1990,2023,0.3185145025752236,Unemployment with intermediate education (% of total labor force with intermediate education),Social Protection & Labor: Unemployment
+SL.UEM.BASC.MA.ZS,2349,186,1990,2023,0.3183789644890214,"Unemployment with basic education, male (% of male labor force with basic education)",Social Protection & Labor: Unemployment
+SL.UEM.BASC.FE.ZS,2346,186,1990,2023,0.31797235023041476,"Unemployment with basic education, female (% of female labor force with basic education)",Social Protection & Labor: Unemployment
+ST.INT.DPRT,2345,133,1995,2020,0.3178368121442125,"International tourism, number of departures",Private Sector & Trade: Travel & tourism
+SL.TLF.BASC.FE.ZS,2344,182,1990,2023,0.3177012740580103,"Labor force with basic education, female (% of female working-age population with basic education)",Social Protection & Labor: Labor force structure
+SL.TLF.BASC.ZS,2343,182,1990,2023,0.3175657359718081,Labor force with basic education (% of total working-age population with basic education),Social Protection & Labor: Labor force structure
+DT.NFL.IMFN.CD,2342,123,1990,2023,0.31743019788560584,"Net financial flows, IMF nonconcessional (NFL, current US$)",Economic Policy & Debt: External debt: Net flows
+SL.TLF.INTM.ZS,2340,183,1990,2023,0.31715912171320143,Labor force with intermediate education (% of total working-age population with intermediate education),Social Protection & Labor: Labor force structure
+SL.TLF.BASC.MA.ZS,2340,182,1990,2023,0.31715912171320143,"Labor force with basic education, male (% of male working-age population with basic education)",Social Protection & Labor: Labor force structure
+SL.TLF.INTM.FE.ZS,2339,183,1990,2023,0.3170235836269992,"Labor force with intermediate education, female (% of female working-age population with intermediate education)",Social Protection & Labor: Labor force structure
+GF.XPD.BUDG.ZS,2339,170,2004,2023,0.3170235836269992,Primary government expenditures as a proportion of original approved budget (%),Public Sector: Government finance
+SL.TLF.INTM.MA.ZS,2338,183,1990,2023,0.31688804554079697,"Labor force with intermediate education, male (% of male working-age population with intermediate education)",Social Protection & Labor: Labor force structure
+SL.UEM.INTM.MA.ZS,2330,187,1990,2023,0.3158037408511792,"Unemployment with intermediate education, male (% of male labor force with intermediate education)",Social Protection & Labor: Unemployment
+EN.ATM.PM25.MC.T1.ZS,2328,194,1990,2017,0.3155326646787747,"PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-1 value (% of total)",Environment: Emissions
+EN.ATM.PM25.MC.ZS,2328,194,1990,2017,0.3155326646787747,"PM2.5 air pollution, population exposed to levels exceeding WHO guideline value (% of total)",Environment: Emissions
+SL.TLF.ADVN.ZS,2328,183,1990,2023,0.3155326646787747,Labor force with advanced education (% of total working-age population with advanced education),Social Protection & Labor: Labor force structure
+EN.ATM.PM25.MC.T2.ZS,2328,194,1990,2017,0.3155326646787747,"PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-2 value (% of total)",Environment: Emissions
+EN.ATM.PM25.MC.T3.ZS,2328,194,1990,2017,0.3155326646787747,"PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-3 value (% of total)",Environment: Emissions
+SL.TLF.ADVN.MA.ZS,2326,183,1990,2023,0.3152615885063703,"Labor force with advanced education, male (% of male working-age population with advanced education)",Social Protection & Labor: Labor force structure
+SL.TLF.ADVN.FE.ZS,2324,183,1990,2023,0.31499051233396586,"Labor force with advanced education, female (% of female working-age population with advanced education)",Social Protection & Labor: Labor force structure
+SL.UEM.INTM.FE.ZS,2322,186,1990,2023,0.3147194361615614,"Unemployment with intermediate education, female (% of female labor force with intermediate education)",Social Protection & Labor: Unemployment
+ER.PTD.TOTL.ZS,2320,213,2013,2023,0.31444835998915693,Terrestrial and marine protected areas (% of total territorial area),Environment: Biodiversity & protected areas
+ER.LND.PTLD.ZS,2320,213,2013,2023,0.31444835998915693,Terrestrial protected areas (% of total land area),Environment: Biodiversity & protected areas
+SL.UEM.ADVN.ZS,2305,188,1990,2023,0.3124152886961236,Unemployment with advanced education (% of total labor force with advanced education),Social Protection & Labor: Unemployment
+SL.UEM.NEET.ZS,2304,182,1990,2023,0.3122797506099214,"Share of youth not in education, employment or training, total (% of youth population)",Social Protection & Labor: Unemployment
+SL.UEM.NEET.MA.ZS,2289,181,1990,2023,0.31024667931688804,"Share of youth not in education, employment or training, male (% of male youth population)",Social Protection & Labor: Unemployment
+SL.UEM.NEET.FE.ZS,2288,181,1990,2023,0.31011114123068584,"Share of youth not in education, employment or training, female (% of female youth population)",Social Protection & Labor: Unemployment
+CM.MKT.LCAP.CD,2278,103,1990,2023,0.3087557603686636,Market capitalization of listed domestic companies (current US$),Financial Sector: Capital markets
+DT.ODA.ODAT.XP.ZS,2278,123,1990,2023,0.3087557603686636,Net ODA received (% of central government expense),Economic Policy & Debt: Official development assistance
+DT.NFL.DPNG.CD,2278,97,1990,2023,0.3087557603686636,"Net flows on external debt, private nonguaranteed (PNG) (NFL, current US$)",Economic Policy & Debt: External debt: Net flows
+CM.MKT.INDX.ZG,2276,84,1990,2023,0.30848468419625913,S&P Global Equity Indices (annual % change),Financial Sector: Capital markets
+SE.PRM.PRS5.MA.ZS,2274,171,1990,2023,0.3082136080238547,"Persistence to grade 5, male (% of cohort)",Education: Efficiency
+SE.PRM.PRS5.FE.ZS,2274,171,1990,2023,0.3082136080238547,"Persistence to grade 5, female (% of cohort)",Education: Efficiency
+NE.GDI.FPRV.CN,2273,105,1990,2023,0.30807806993765247,"Gross fixed capital formation, private sector (current LCU)",Economic Policy & Debt: National accounts: Local currency at current prices: Expenditure on GDP
+NE.GDI.FPRV.ZS,2273,105,1990,2023,0.30807806993765247,"Gross fixed capital formation, private sector (% of GDP)",Economic Policy & Debt: National accounts: Shares of GDP & other
+SL.UEM.ADVN.MA.ZS,2270,183,1990,2023,0.3076714556790458,"Unemployment with advanced education, male (% of male labor force with advanced education)",Social Protection & Labor: Unemployment
+CM.MKT.LCAP.GD.ZS,2269,103,1990,2023,0.3075359175928436,Market capitalization of listed domestic companies (% of GDP),Financial Sector: Capital markets
+DT.DOD.MIBR.CD,2265,92,1990,2023,0.3069937652480347,"PPG, IBRD (DOD, current US$)",Economic Policy & Debt: External debt: Debt outstanding
+SL.UEM.ADVN.FE.ZS,2262,187,1990,2023,0.306587150989428,"Unemployment with advanced education, female (% of female labor force with advanced education)",Social Protection & Labor: Unemployment
+SE.SEC.NENR,2261,182,1990,2019,0.3064516129032258,"School enrollment, secondary (% net)",Education: Participation
+DT.NFL.PNGC.CD,2247,96,1990,2023,0.3045540796963947,"PNG, commercial banks and other creditors (NFL, current US$)",Economic Policy & Debt: External debt: Net flows
+NE.RSB.GNFS.KN,2244,160,1990,2023,0.30414746543778803,External balance on goods and services (constant LCU),Economic Policy & Debt: National accounts: Local currency at constant prices: Expenditure on GDP
+SE.PRM.NENR.FE,2237,187,1990,2019,0.30319869883437245,"School enrollment, primary, female (% net)",Education: Participation
+SE.PRM.NENR.MA,2237,187,1990,2019,0.30319869883437245,"School enrollment, primary, male (% net)",Education: Participation
+SI.POV.GINI,2215,171,1990,2023,0.30021686093792355,Gini index,Poverty: Income distribution
+SI.DST.FRST.10,2215,171,1990,2023,0.30021686093792355,Income share held by lowest 10%,Poverty: Income distribution
+SI.DST.05TH.20,2215,171,1990,2023,0.30021686093792355,Income share held by highest 20%,Poverty: Income distribution
+SI.POV.LMIC.GP,2215,171,1990,2023,0.30021686093792355,Poverty gap at $4.20 a day (2021 PPP) (%),Poverty: Poverty rates
+SI.POV.LMIC,2215,171,1990,2023,0.30021686093792355,Poverty headcount ratio at $4.20 a day (2021 PPP) (% of population),Poverty: Poverty rates
+IP.TMK.NRCT,2215,163,2004,2023,0.30021686093792355,"Trademark applications, nonresident, by count",Infrastructure: Technology
+SI.POV.SOPO,2215,171,1990,2023,0.30021686093792355,Poverty headcount ratio at societal poverty line (% of population),Poverty: Poverty rates
+SI.POV.DDAY,2215,171,1990,2023,0.30021686093792355,Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population),Poverty: Poverty rates
+SI.DST.FRST.20,2215,171,1990,2023,0.30021686093792355,Income share held by lowest 20%,Poverty: Income distribution
+SI.POV.UMIC,2215,171,1990,2023,0.30021686093792355,Poverty headcount ratio at $8.30 a day (2021 PPP) (% of population),Poverty: Poverty rates
+SI.DST.02ND.20,2215,171,1990,2023,0.30021686093792355,Income share held by second 20%,Poverty: Income distribution
+SI.DST.03RD.20,2215,171,1990,2023,0.30021686093792355,Income share held by third 20%,Poverty: Income distribution
+SI.DST.10TH.10,2215,171,1990,2023,0.30021686093792355,Income share held by highest 10%,Poverty: Income distribution
+SI.DST.04TH.20,2215,171,1990,2023,0.30021686093792355,Income share held by fourth 20%,Poverty: Income distribution
+SI.POV.GAPS,2215,171,1990,2023,0.30021686093792355,Poverty gap at $3.00 a day (2021 PPP) (%),Poverty: Poverty rates
+SI.SPR.PGAP,2215,171,1990,2023,0.30021686093792355,Prosperity gap (average shortfall from a prosperity standard of $28/day),Poverty: Shared prosperity
+SI.POV.UMIC.GP,2215,171,1990,2023,0.30021686093792355,Poverty gap at $8.30 a day (2021 PPP) (%),Poverty: Poverty rates
+SL.TLF.PART.ZS,2206,165,1990,2023,0.29899701816210356,"Part time employment, total (% of total employment)",Social Protection & Labor: Economic activity
+SL.TLF.PART.MA.ZS,2206,165,1990,2023,0.29899701816210356,"Part time employment, male (% of total male employment)",Social Protection & Labor: Economic activity
+SL.TLF.PART.FE.ZS,2206,165,1990,2023,0.29899701816210356,"Part time employment, female (% of total female employment)",Social Protection & Labor: Economic activity
+SI.DST.50MD,2198,171,1990,2023,0.29791271347248577,Proportion of people living below 50 percent of median income (%),Poverty: Income distribution
+IP.TMK.RSCT,2192,160,2004,2023,0.29709948495527244,"Trademark applications, resident, by count",Infrastructure: Technology
+SE.SEC.NENR.FE,2186,182,1990,2019,0.2962862564380591,"School enrollment, secondary, female (% net)",Education: Participation
+SE.SEC.NENR.MA,2186,182,1990,2019,0.2962862564380591,"School enrollment, secondary, male (% net)",Education: Participation
+SE.SEC.PROG.MA.ZS,2175,178,1990,2018,0.29479533748983466,"Progression to secondary school, male (%)",Education: Efficiency
+SE.SEC.PROG.FE.ZS,2175,178,1990,2018,0.29479533748983466,"Progression to secondary school, female (%)",Education: Efficiency
+SE.PRM.TENR.MA,2171,187,1990,2019,0.29425318514502574,"Adjusted net enrollment rate, primary, male (% of primary school age children)",Education: Participation
+SE.PRM.TENR.FE,2170,187,1990,2019,0.29411764705882354,"Adjusted net enrollment rate, primary, female (% of primary school age children)",Education: Participation
+IS.RRS.GOOD.MT.K6,2165,113,1995,2021,0.2934399566278124,"Railways, goods transported (million ton-km)",Infrastructure: Transportation
+CM.MKT.TRNR,2152,102,1990,2023,0.2916779615071835,"Stocks traded, turnover ratio of domestic shares (%)",Financial Sector: Capital markets
+NY.GDP.DISC.KN,2151,155,1990,2023,0.2915424234209813,Discrepancy in expenditure estimate of GDP (constant LCU),Economic Policy & Debt: National accounts: Local currency at constant prices: Expenditure on GDP
+SE.XPD.TERT.ZS,2142,184,1990,2019,0.2903225806451613,Expenditure on tertiary education (% of government expenditure on education),Education: Inputs
+IS.RRS.TOTL.KM,2139,116,1995,2021,0.28991596638655465,Rail lines (total route-km),Infrastructure: Transportation
+FB.AST.NPER.ZS,2138,153,2000,2023,0.2897804283003524,Bank nonperforming loans to total gross loans (%),Financial Sector: Assets
+IS.RRS.PASG.KM,2137,107,1995,2021,0.2896448902141502,"Railways, passengers carried (million passenger-km)",Infrastructure: Transportation
+IS.SHP.GOOD.TU,2129,168,2005,2023,0.2885605855245324,Container port traffic (TEU: 20 foot equivalent units),Infrastructure: Transportation
+SH.HIV.PMTC.ZS,2107,91,2000,2023,0.2855787476280835,Antiretroviral therapy coverage for PMTCT (% of pregnant women living with HIV),Health: Risk factors
+FB.BNK.CAPA.ZS,2089,150,2000,2023,0.28313906207644346,Bank capital to assets ratio (%),Financial Sector: Assets
+FR.INR.RISK,2059,87,1990,2023,0.27907291949037677,"Risk premium on lending (lending rate minus treasury bill rate, %)",Financial Sector: Interest rates
+SE.TER.CUAT.ST.ZS,2050,188,1990,2023,0.2778530767145568,"Educational attainment, at least completed short-cycle tertiary, population 25+, total (%) (cumulative)",Education: Outcomes
+SE.TER.CUAT.ST.MA.ZS,2028,189,1990,2023,0.2748712388181079,"Educational attainment, at least completed short-cycle tertiary, population 25+, male (%) (cumulative)",Education: Outcomes
+SH.H2O.SMDW.RU.ZS,2017,85,2000,2023,0.2733803198698834,"People using safely managed drinking water services, rural (% of rural population)",Health: Disease prevention
+EN.POP.SLUM.UR.ZS,2015,196,2000,2022,0.27310924369747897,Population living in slums (% of urban population),Environment: Density & urbanization
+SE.SEC.CUAT.UP.ZS,1997,197,1990,2023,0.270669558145839,"Educational attainment, at least completed upper secondary, population 25+, total (%) (cumulative)",Education: Outcomes
+SE.TER.CUAT.ST.FE.ZS,1990,184,1990,2023,0.2697207915424234,"Educational attainment, at least completed short-cycle tertiary, population 25+, female (%) (cumulative)",Education: Outcomes
+SE.SEC.CUAT.UP.FE.ZS,1990,197,1990,2023,0.2697207915424234,"Educational attainment, at least completed upper secondary, population 25+, female (%) (cumulative)",Education: Outcomes
+DC.DAC.GRCL.CD,1984,159,1996,2023,0.2689075630252101,"Net bilateral aid flows from DAC donors, Greece (current US$)",Economic Policy & Debt: Official development assistance
+SE.PRM.TCAQ.ZS,1982,159,1998,2023,0.2686364868528056,Trained teachers in primary education (% of total teachers),Education: Inputs
+SE.SEC.CUAT.UP.MA.ZS,1980,198,1990,2023,0.2683654106804012,"Educational attainment, at least completed upper secondary, population 25+, male (%) (cumulative)",Education: Outcomes
+SE.PRM.CUAT.ZS,1960,197,1990,2023,0.2656546489563567,"Educational attainment, at least completed primary, population 25+ years, total (%) (cumulative)",Education: Outcomes
+SE.PRM.CUAT.MA.ZS,1950,198,1990,2023,0.2642992680943345,"Educational attainment, at least completed primary, population 25+ years, male (%) (cumulative)",Education: Outcomes
+SP.POP.SCIE.RD.P6,1948,145,1996,2023,0.26402819192193006,Researchers in R&D (per million people),Infrastructure: Technology
+SE.PRM.CUAT.FE.ZS,1940,197,1990,2023,0.26294388723231227,"Educational attainment, at least completed primary, population 25+ years, female (%) (cumulative)",Education: Outcomes
+SE.XPD.PRIM.ZS,1919,175,1990,2019,0.2600975874220656,Expenditure on primary education (% of government expenditure on education),Education: Inputs
+SE.XPD.SECO.ZS,1907,175,1990,2019,0.2584711303876389,Expenditure on secondary education (% of government expenditure on education),Education: Inputs
+ER.MRN.PTMR.ZS,1875,174,2013,2023,0.2541339116291678,Marine protected areas (% of territorial waters),Environment: Biodiversity & protected areas
+SE.SEC.CUAT.LO.MA.ZS,1870,202,1990,2023,0.2534562211981567,"Educational attainment, at least completed lower secondary, population 25+, male (%) (cumulative)",Education: Outcomes
+SE.SEC.CUAT.LO.ZS,1847,201,1990,2023,0.25033884521550553,"Educational attainment, at least completed lower secondary, population 25+, total (%) (cumulative)",Education: Outcomes
+SE.SEC.CUAT.LO.FE.ZS,1834,201,1990,2023,0.24857685009487665,"Educational attainment, at least completed lower secondary, population 25+, female (%) (cumulative)",Education: Outcomes
+DT.NFL.IAEA.CD,1830,119,2006,2023,0.24803469775006776,"Net official flows from UN agencies, IAEA (current US$)",Economic Policy & Debt: Official development assistance
+SE.PRM.TCAQ.FE.ZS,1813,151,1998,2023,0.24573055028462998,"Trained teachers in primary education, female (% of female teachers)",Education: Inputs
+SE.XPD.CTOT.ZS,1813,174,1998,2023,0.24573055028462998,"Current education expenditure, total (% of total expenditure in public institutions)",Education: Inputs
+SE.PRM.TCAQ.MA.ZS,1812,151,1998,2023,0.24559501219842775,"Trained teachers in primary education, male (% of male teachers)",Education: Inputs
+SE.XPD.CSEC.ZS,1805,172,1998,2023,0.2446462455950122,"Current education expenditure, secondary (% of total expenditure in secondary public institutions)",Education: Inputs
+SE.XPD.CPRM.ZS,1792,169,1998,2023,0.2428842504743833,"Current education expenditure, primary (% of total expenditure in primary public institutions)",Education: Inputs
+SE.XPD.CTER.ZS,1774,172,1998,2023,0.2404445649227433,"Current education expenditure, tertiary (% of total expenditure in tertiary public institutions)",Education: Inputs
+VC.IDP.NWDS,1773,199,2008,2023,0.24030902683654107,"Internally displaced persons, new displacement associated with disasters (number of cases)",Public Sector: Conflict & fragility
+FB.CBK.BRWR.P3,1764,117,2004,2023,0.23908918406072105,"Borrowers from commercial banks (per 1,000 adults)",Financial Sector: Access
+SH.STA.HYGN.ZS,1701,120,2000,2023,0.23055028462998103,People with basic handwashing facilities including soap and water (% of population),Health: Disease prevention
+SL.EMP.SMGT.FE.ZS,1675,152,2000,2023,0.22702629438872324,Female share of employment in senior and middle management (%),Social Protection & Labor: Economic activity
+DC.DAC.CZEL.CD,1670,129,2005,2023,0.2263486039577121,"Net bilateral aid flows from DAC donors, Czech Republic (current US$)",Economic Policy & Debt: Official development assistance
+FB.CBK.DPTR.P3,1664,111,2004,2023,0.2255353754404988,"Depositors with commercial banks (per 1,000 adults)",Financial Sector: Access
+DC.DAC.POLL.CD,1662,134,2005,2023,0.22526429926809433,"Net bilateral aid flows from DAC donors, Poland (current US$)",Economic Policy & Debt: Official development assistance
+DT.NFL.UNAI.CD,1661,136,2005,2023,0.22512876118189212,"Net official flows from UN agencies, UNAIDS (current US$)",Economic Policy & Debt: Official development assistance
+SH.STA.HYGN.RU.ZS,1629,113,2000,2023,0.22079154242342097,"People with basic handwashing facilities including soap and water, rural (% of rural population)",Health: Disease prevention
+GC.DOD.TOTL.CN,1614,109,1990,2023,0.21875847113038763,"Central government debt, total (current LCU)",Public Sector: Government finance: Deficit & financing
+GC.DOD.TOTL.GD.ZS,1613,109,1990,2023,0.21862293304418542,"Central government debt, total (% of GDP)",Public Sector: Government finance: Deficit & financing
+DC.DAC.PRTL.CD,1608,142,1990,2023,0.2179452426131743,"Net bilateral aid flows from DAC donors, Portugal (current US$)",Economic Policy & Debt: Official development assistance
+DT.NFL.WHOL.CD,1605,140,2011,2023,0.21753862835456764,"Net official flows from UN agencies, WHO (current US$)",Economic Policy & Debt: Official development assistance
+SE.XPD.PRIM.PC.ZS,1602,172,1995,2018,0.21713201409596097,"Government expenditure per student, primary (% of GDP per capita)",Education: Inputs
+SH.STA.HYGN.UR.ZS,1602,113,2000,2023,0.21713201409596097,"People with basic handwashing facilities including soap and water, urban (% of urban population)",Health: Disease prevention
+DT.NFL.ILOG.CD,1582,136,2012,2023,0.2144212523719165,"Net official flows from UN agencies, ILO (current US$)",Economic Policy & Debt: Official development assistance
+IQ.SPI.PIL4,1560,188,2015,2023,0.2114394144754676,Statistical performance indicators (SPI): Pillar 4 data sources score (scale 0-100),Public Sector: Policy & institutions
+SE.SEC.CUAT.PO.MA.ZS,1537,193,1990,2023,0.20832203849281647,"Educational attainment, at least completed post-secondary, population 25+, male (%) (cumulative)",Education: Outcomes
+IQ.SPI.PIL5,1519,191,2016,2023,0.20588235294117646,Statistical performance indicators (SPI): Pillar 5 data infrastructure score (scale 0-100),Public Sector: Policy & institutions
+SM.POP.TOTL.ZS,1512,216,1990,2020,0.2049335863377609,International migrant stock (% of population),Social Protection & Labor: Migration
+SM.POP.TOTL,1505,215,1990,2020,0.20398481973434535,"International migrant stock, total",Social Protection & Labor: Migration
+SH.DTH.NCOM.ZS,1480,185,2000,2023,0.20059636757928978,"Cause of death, by non-communicable diseases (% of total)",Health: Risk factors
+SH.DTH.INJR.ZS,1480,185,2000,2023,0.20059636757928978,"Cause of death, by injury (% of total)",Health: Risk factors
+SH.DTH.COMM.ZS,1480,185,2000,2023,0.20059636757928978,"Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions (% of total)",Health: Risk factors
+MS.MIL.XPRT.KD,1474,111,1990,2023,0.19978313906207645,Arms exports (SIPRI trend indicator values),Public Sector: Defense & arms trade
+SE.XPD.TERT.PC.ZS,1451,168,1992,2018,0.19666576307942532,"Government expenditure per student, tertiary (% of GDP per capita)",Education: Inputs
+SE.XPD.SECO.PC.ZS,1442,167,1995,2018,0.1954459203036053,"Government expenditure per student, secondary (% of GDP per capita)",Education: Inputs
+IQ.CPA.TRAN.XQ,1437,87,2005,2023,0.1947682298725942,"CPIA transparency, accountability, and corruption in the public sector rating (1=low to 6=high)",Public Sector: Policy & institutions
+IQ.CPA.PADM.XQ,1437,87,2005,2023,0.1947682298725942,CPIA quality of public administration rating (1=low to 6=high),Public Sector: Policy & institutions
+IQ.CPA.HRES.XQ,1437,87,2005,2023,0.1947682298725942,CPIA building human resources rating (1=low to 6=high),Public Sector: Policy & institutions
+IQ.CPA.DEBT.XQ,1437,87,2005,2023,0.1947682298725942,CPIA debt policy rating (1=low to 6=high),Public Sector: Policy & institutions
+IQ.CPA.BREG.XQ,1437,87,2005,2023,0.1947682298725942,CPIA business regulatory environment rating (1=low to 6=high),Public Sector: Policy & institutions
+IQ.CPA.MACR.XQ,1437,87,2005,2023,0.1947682298725942,CPIA macroeconomic management rating (1=low to 6=high),Public Sector: Policy & institutions
+IQ.CPA.GNDR.XQ,1437,87,2005,2023,0.1947682298725942,CPIA gender equality rating (1=low to 6=high),Public Sector: Policy & institutions
+IQ.CPA.FINS.XQ,1437,87,2005,2023,0.1947682298725942,CPIA financial sector rating (1=low to 6=high),Public Sector: Policy & institutions
+IQ.CPA.FISP.XQ,1437,87,2005,2023,0.1947682298725942,CPIA fiscal policy rating (1=low to 6=high),Public Sector: Policy & institutions
+IQ.CPA.ECON.XQ,1437,87,2005,2023,0.1947682298725942,CPIA economic management cluster average (1=low to 6=high),Public Sector: Policy & institutions
+IQ.CPA.ENVR.XQ,1437,87,2005,2023,0.1947682298725942,CPIA policy and institutions for environmental sustainability rating (1=low to 6=high),Public Sector: Policy & institutions
+IQ.CPA.FINQ.XQ,1437,87,2005,2023,0.1947682298725942,CPIA quality of budgetary and financial management rating (1=low to 6=high),Public Sector: Policy & institutions
+IQ.CPA.PRES.XQ,1437,87,2005,2023,0.1947682298725942,CPIA equity of public resource use rating (1=low to 6=high),Public Sector: Policy & institutions
+IQ.CPA.PROP.XQ,1437,87,2005,2023,0.1947682298725942,CPIA property rights and rule-based governance rating (1=low to 6=high),Public Sector: Policy & institutions
+IQ.CPA.IRAI.XQ,1437,87,2005,2023,0.1947682298725942,IDA resource allocation index (1=low to 6=high),Public Sector: Policy & institutions
+IQ.CPA.REVN.XQ,1437,87,2005,2023,0.1947682298725942,CPIA efficiency of revenue mobilization rating (1=low to 6=high),Public Sector: Policy & institutions
+IQ.CPA.STRC.XQ,1437,87,2005,2023,0.1947682298725942,CPIA structural policies cluster average (1=low to 6=high),Public Sector: Policy & institutions
+IQ.CPA.PUBS.XQ,1437,87,2005,2023,0.1947682298725942,CPIA public sector management and institutions cluster average (1=low to 6=high),Public Sector: Policy & institutions
+IQ.CPA.TRAD.XQ,1437,87,2005,2023,0.1947682298725942,CPIA trade rating (1=low to 6=high),Public Sector: Policy & institutions
+IQ.SPI.PIL2,1436,189,2016,2023,0.19463269178639198,Statistical performance indicators (SPI): Pillar 2 data services score (scale 0-100),Public Sector: Policy & institutions
+IQ.CPA.SOCI.XQ,1432,86,2005,2023,0.19409053944158308,CPIA policies for social inclusion/equity cluster average (1=low to 6=high),Public Sector: Policy & institutions
+IQ.CPA.PROT.XQ,1429,85,2005,2023,0.19368392518297642,CPIA social protection rating (1=low to 6=high),Public Sector: Policy & institutions
+SE.PRE.TCAQ.ZS,1428,147,1998,2023,0.1935483870967742,Trained teachers in preprimary education (% of total teachers),Education: Inputs
+IQ.SPI.OVRL,1425,187,2016,2023,0.19314177283816752,Statistical performance indicators (SPI): Overall score (scale 0-100),Public Sector: Policy & institutions
+SE.PRM.NINT.ZS,1418,168,1998,2019,0.19219300623475197,Net intake rate in grade 1 (% of official school-age population),Education: Efficiency
+SE.PRM.NINT.MA.ZS,1396,168,1998,2019,0.18921116833830307,"Net intake rate in grade 1, male (% of official school-age population)",Education: Efficiency
+SE.PRM.NINT.FE.ZS,1396,168,1998,2019,0.18921116833830307,"Net intake rate in grade 1, female (% of official school-age population)",Education: Efficiency
+SE.TER.CUAT.BA.FE.ZS,1358,191,1990,2023,0.1840607210626186,"Educational attainment, at least Bachelor's or equivalent, population 25+, female (%) (cumulative)",Education: Outcomes
+SE.TER.CUAT.BA.ZS,1357,191,1990,2023,0.18392518297641638,"Educational attainment, at least Bachelor's or equivalent, population 25+, total (%) (cumulative)",Education: Outcomes
+SE.TER.CUAT.BA.MA.ZS,1351,192,1990,2023,0.18311195445920303,"Educational attainment, at least Bachelor's or equivalent, population 25+, male (%) (cumulative)",Education: Outcomes
+DT.NFL.BOND.CD,1337,81,1990,2023,0.18121442125237192,"Portfolio investment, bonds (PPG + PNG) (NFL, current US$)",Economic Policy & Debt: External debt: Net flows
+DT.NFL.PBND.CD,1337,81,1990,2023,0.18121442125237192,"PPG, bonds (NFL, current US$)",Economic Policy & Debt: External debt: Net flows
+SH.PRV.SMOK.FE,1328,166,2000,2023,0.1799945784765519,"Prevalence of current tobacco use, females (% of female adults)",Health: Risk factors
+SH.PRV.SMOK,1328,166,2000,2023,0.1799945784765519,Prevalence of current tobacco use (% of adults),Health: Risk factors
+SH.PRV.SMOK.MA,1328,166,2000,2023,0.1799945784765519,"Prevalence of current tobacco use, males (% of male adults)",Health: Risk factors
+SE.PRE.TCAQ.FE.ZS,1326,141,1998,2023,0.17972350230414746,"Trained teachers in preprimary education, female (% of female teachers)",Education: Inputs
+SE.SEC.TCAQ.ZS,1324,149,1998,2023,0.17945242613174303,Trained teachers in secondary education (% of total teachers),Education: Inputs
+DC.DAC.HUNL.CD,1298,128,2005,2023,0.17592843589048524,"Net bilateral aid flows from DAC donors, Hungary (current US$)",Economic Policy & Debt: Official development assistance
+IT.NET.USER.MA.ZS,1294,135,2000,2023,0.17538628354567634,"Individuals using the Internet, male (% of male population)",Infrastructure: Communications
+IT.NET.USER.FE.ZS,1293,135,2000,2023,0.1752507454594741,"Individuals using the Internet, female (% of female population)",Infrastructure: Communications
+AG.LND.IRIG.AG.ZS,1285,122,1990,2023,0.17416644076985632,Agricultural irrigated land (% of total agricultural land),Environment: Land use
+NV.FSM.TOTL.CN,1254,72,1990,2023,0.16996476009758743,Financial Intermediary Services Indirectly Measured (FISIM) (current LCU),Economic Policy & Debt: National accounts: Local currency at current prices: Value added
+SN.ITK.VITA.ZS,1244,64,2000,2023,0.16860937923556518,Vitamin A supplementation coverage rate (% of children ages 6-59 months),Health: Nutrition
+SE.SEC.CUAT.PO.FE.ZS,1231,168,1990,2023,0.1668473841149363,"Educational attainment, at least completed post-secondary, population 25+, female (%) (cumulative)",Education: Outcomes
+SE.SEC.CUAT.PO.ZS,1226,167,1990,2023,0.16616969368392517,"Educational attainment, at least completed post-secondary, population 25+, total (%) (cumulative)",Education: Outcomes
+SE.ADT.1524.LT.FE.ZS,1217,170,1990,2023,0.16494985090810518,"Literacy rate, youth female (% of females ages 15-24)",Education: Outcomes
+SE.SEC.TCAQ.MA.ZS,1213,142,1998,2023,0.1644076985632963,"Trained teachers in secondary education, male (% of male teachers)",Education: Inputs
+SE.SEC.TCAQ.FE.ZS,1213,142,1998,2023,0.1644076985632963,"Trained teachers in secondary education, female (% of female teachers)",Education: Inputs
+GC.TAX.EXPT.CN,1202,90,1990,2023,0.16291677961507184,Taxes on exports (current LCU),Public Sector: Government finance: Revenue
+GC.TAX.EXPT.ZS,1199,90,1990,2023,0.16251016535646517,Taxes on exports (% of tax revenue),Public Sector: Government finance: Revenue
+SH.STA.MMRT.NE,1193,111,1990,2023,0.16169693683925182,"Maternal mortality ratio (national estimate, per 100,000 live births)",Health: Reproductive health
+FS.AST.DOMS.GD.ZS,1180,69,1990,2023,0.15993494171862294,Domestic credit provided by financial sector (% of GDP),Financial Sector: Assets
+SP.POP.TECH.RD.P6,1166,122,1996,2018,0.15803740851179182,Technicians in R&D (per million people),Infrastructure: Technology
+SE.ADT.1524.LT.FM.ZS,1159,170,1990,2023,0.15708864190837626,"Literacy rate, youth (ages 15-24), gender parity index (GPI)",Education: Outcomes
+SE.ADT.1524.LT.MA.ZS,1147,170,1990,2023,0.15546218487394958,"Literacy rate, youth male (% of males ages 15-24)",Education: Outcomes
+SE.ADT.1524.LT.ZS,1146,169,1990,2023,0.15532664678774735,"Literacy rate, youth total (% of people ages 15-24)",Education: Outcomes
+SE.PRE.TCAQ.MA.ZS,1146,129,1998,2023,0.15532664678774735,"Trained teachers in preprimary education, male (% of male teachers)",Education: Inputs
+SN.ITK.MSFI.ZS,1145,157,2015,2023,0.15519110870154512,Prevalence of moderate or severe food insecurity in the population (%),Health
+VC.BTL.DETH,1134,103,1990,2023,0.15370018975332067,Battle-related deaths (number of people),Public Sector: Conflict & fragility
+SI.POV.NAHC,1134,160,1990,2023,0.15370018975332067,Poverty headcount ratio at national poverty lines (% of population),Poverty: Poverty rates
+SN.ITK.SVFI.ZS,1127,155,2015,2023,0.1527514231499051,Prevalence of severe food insecurity in the population (%),Health
+SE.TER.CUAT.MS.FE.ZS,1109,170,1990,2023,0.1503117375982651,"Educational attainment, at least Master's or equivalent, population 25+, female (%) (cumulative)",Education: Outcomes
+SE.TER.CUAT.MS.MA.ZS,1105,169,1990,2023,0.1497695852534562,"Educational attainment, at least Master's or equivalent, population 25+, male (%) (cumulative)",Education: Outcomes
+SE.TER.CUAT.MS.ZS,1102,170,1990,2023,0.14936297099484955,"Educational attainment, at least Master's or equivalent, population 25+, total (%) (cumulative)",Education: Outcomes
+IE.PPI.ENGY.CD,1085,116,1990,2023,0.14705882352941177,Investment in energy with private participation (current US$),Private Sector & Trade: Private infrastructure investment
+SH_UHC_FH40,1077,164,1990,2023,0.14597451883979398,Proportion of population facing financial hardship due to out-of-pocket health expenditure (%),Health: Universal Health Coverage
+SH.STA.WAST.ZS,1072,164,1990,2023,0.14529682840878286,"Prevalence of wasting, weight for height (% of children under 5)",Health: Nutrition
+SH.STA.STNT.ZS,1072,163,1990,2023,0.14529682840878286,"Prevalence of stunting, height for age (% of children under 5)",Health: Nutrition
+LP.LPI.INFR.XQ,1071,169,2007,2022,0.14516129032258066,Logistics performance index: Quality of trade and transport-related infrastructure (1=low to 5=high),Private Sector & Trade: Trade facilitation
+LP.LPI.ITRN.XQ,1071,169,2007,2022,0.14516129032258066,Logistics performance index: Ease of arranging competitively priced shipments (1=low to 5=high),Private Sector & Trade: Trade facilitation
+LP.LPI.LOGS.XQ,1071,169,2007,2022,0.14516129032258066,Logistics performance index: Competence and quality of logistics services (1=low to 5=high),Private Sector & Trade: Trade facilitation
+LP.LPI.TRAC.XQ,1071,169,2007,2022,0.14516129032258066,Logistics performance index: Ability to track and trace consignments (1=low to 5=high),Private Sector & Trade: Trade facilitation
+LP.LPI.TIME.XQ,1071,169,2007,2022,0.14516129032258066,Logistics performance index: Frequency with which shipments reach consignee within scheduled or expected time (1=low to 5=high),Private Sector & Trade: Trade facilitation
+LP.LPI.CUST.XQ,1071,169,2007,2022,0.14516129032258066,Logistics performance index: Efficiency of customs clearance process (1=low to 5=high),Trade
+LP.LPI.OVRL.XQ,1071,169,2007,2022,0.14516129032258066,Logistics performance index: Overall (1=low to 5=high),Private Sector & Trade: Trade facilitation
+SH.STA.MALN.ZS,1067,162,1990,2023,0.14461913797777176,"Prevalence of underweight, weight for age (% of children under 5)",Health: Nutrition
+SH_UHC_FH40_LARGE,1055,161,1990,2023,0.14299268094334508,Proportion of population facing large (but non-impoverishing) out-of-pocket health expenditure (%),Health: Universal Health Coverage
+SH_UHC_FH40_IMPOV,1055,161,1990,2023,0.14299268094334508,"Proportion of population facing impoverishing out-of-pocket health expenditure, based on the societal poverty line (%)",Health: Universal Health Coverage
+SE.SEC.TCAQ.LO.ZS,1042,130,1998,2023,0.1412306858227162,Trained teachers in lower secondary education (% of total teachers),Education: Inputs
+DC.ODA.TOTL.KD,1003,32,1990,2023,0.1359447004608295,"Net ODA provided, total (constant 2023 US$)",Economic Policy & Debt: Official development assistance
+DC.ODA.TOTL.CD,1003,32,1990,2023,0.1359447004608295,"Net ODA provided, total (current US$)",Economic Policy & Debt: Official development assistance
+SP.DYN.CONU.ZS,1002,177,1990,2023,0.13580916237462726,"Contraceptive prevalence, any method (% of married women ages 15-49)",Health: Reproductive health
+SI.POV.MPWB,996,158,2008,2023,0.13499593385741393,Multidimensional poverty headcount ratio (World Bank) (% of population),Poverty: Poverty rates
+SH.STA.OWGH.ZS,996,164,1990,2023,0.13499593385741393,"Prevalence of overweight, weight for height (% of children under 5)",Health: Nutrition
+SE.ADT.LITR.FE.ZS,992,168,1990,2023,0.13445378151260504,"Literacy rate, adult female (% of females ages 15 and above)",Education: Outcomes
+SE.ADT.LITR.ZS,992,167,1990,2023,0.13445378151260504,"Literacy rate, adult total (% of people ages 15 and above)",Education: Outcomes
+SE.ADT.LITR.MA.ZS,990,167,1990,2023,0.1341827053402006,"Literacy rate, adult male (% of males ages 15 and above)",Education: Outcomes
+SE.SEC.TCAQ.LO.FE.ZS,990,126,1998,2023,0.1341827053402006,"Trained teachers in lower secondary education, female (% of female teachers)",Education: Inputs
+SE.SEC.TCAQ.LO.MA.ZS,989,125,1998,2023,0.13404716725399837,"Trained teachers in lower secondary education, male (% of male teachers)",Education: Inputs
+SH_UHC_FH40_PUSHED,982,155,1990,2023,0.13309840065058282,Proportion of population pushed into poverty (based on the societal poverty line) due to out-of-pocket health expenditure (%),Health: Universal Health Coverage
+SH_UHC_FH40_FURTHER,982,155,1990,2023,0.13309840065058282,"Proportion of population further impoverished due to out-of-pocket health expenditure, based on the societal poverty line (%)",Health: Universal Health Coverage
+DC.ODA.TLDC.CD,977,32,1990,2023,0.1324207102195717,"Net ODA provided, to the least developed countries (current US$)",Economic Policy & Debt: Official development assistance
+DC.ODA.TLDC.GN.ZS,968,32,1990,2023,0.1312008674437517,Net ODA provided to the least developed countries (% of GNI),Economic Policy & Debt: Official development assistance
+SE.SEC.TCAQ.UP.ZS,959,130,1998,2023,0.12998102466793168,Trained teachers in upper secondary education (% of total teachers),Education: Inputs
+SP.DYN.CONM.ZS,951,174,1990,2023,0.1288967199783139,"Contraceptive prevalence, any modern method (% of married women ages 15-49)",Health: Reproductive health
+SH.STA.ANVC.ZS,937,171,1990,2021,0.12699918677148278,Pregnant women receiving prenatal care (%),Health: Reproductive health
+SH.SVR.WAST.ZS,934,160,1990,2023,0.12659257251287612,"Prevalence of severe wasting, weight for height (% of children under 5)",Health: Nutrition
+IE.PPN.ENGY.CD,930,112,1990,2023,0.12605042016806722,Public private partnerships investment in energy (current US$),Private Sector & Trade: Private infrastructure investment
+FS.AST.DOMO.GD.ZS,925,63,2001,2023,0.1253727297370561,Claims on other sectors of the domestic economy (% of GDP),Financial Sector: Assets
+DT.NFL.FAOG.CD,922,139,2013,2023,0.12496611547844945,"Net official flows from UN agencies, FAO (current US$)",Economic Policy & Debt: Official development assistance
+SE.TER.CUAT.DO.MA.ZS,918,152,1994,2023,0.12442396313364056,"Educational attainment, Doctoral or equivalent, population 25+, male (%) (cumulative)",Education: Outcomes
+SE.TER.CUAT.DO.ZS,913,153,1994,2023,0.12374627270262945,"Educational attainment, Doctoral or equivalent, population 25+, total (%) (cumulative)",Education: Outcomes
+SE.TER.CUAT.DO.FE.ZS,908,151,1994,2023,0.12306858227161832,"Educational attainment, Doctoral or equivalent, population 25+, female (%) (cumulative)",Education: Outcomes
+SE.SEC.TCAQ.UP.FE.ZS,904,127,1998,2023,0.12252642992680943,"Trained teachers in upper secondary education, female (% of female teachers)",Education: Inputs
+SE.SEC.TCAQ.UP.MA.ZS,904,127,1998,2023,0.12252642992680943,"Trained teachers in upper secondary education, male (% of male teachers)",Education: Inputs
+SH.STA.WAST.MA.ZS,901,160,1990,2023,0.12211981566820276,"Prevalence of wasting, weight for height, male (% of children under 5)",Health: Nutrition
+SH.STA.WAST.FE.ZS,901,160,1990,2023,0.12211981566820276,"Prevalence of wasting, weight for height, female (% of children under 5)",Health: Nutrition
+SH.STA.MALN.FE.ZS,895,159,1990,2023,0.12130658715098942,"Prevalence of underweight, weight for age, female (% of children under 5)",Health: Nutrition
+SH.STA.MALN.MA.ZS,895,159,1990,2023,0.12130658715098942,"Prevalence of underweight, weight for age, male (% of children under 5)",Health: Nutrition
+SH.SVR.WAST.FE.ZS,894,159,1990,2023,0.1211710490647872,"Prevalence of severe wasting, weight for height, female (% of children under 5)",Health: Nutrition
+SH.SVR.WAST.MA.ZS,894,159,1990,2023,0.1211710490647872,"Prevalence of severe wasting, weight for height, male (% of children under 5)",Health: Nutrition
+SH.STA.STNT.FE.ZS,892,159,1990,2023,0.12089997289238276,"Prevalence of stunting, height for age, female (% of children under 5)",Health: Nutrition
+SH.STA.STNT.MA.ZS,892,159,1990,2023,0.12089997289238276,"Prevalence of stunting, height for age, male (% of children under 5)",Health: Nutrition
+SH.STA.OWGH.FE.ZS,869,160,1990,2023,0.11778259690973164,"Prevalence of overweight, weight for height, female (% of children under 5)",Health: Nutrition
+SH.STA.OWGH.MA.ZS,869,160,1990,2023,0.11778259690973164,"Prevalence of overweight, weight for height, male (% of children under 5)",Health: Nutrition
+NV.FSM.TOTL.KN,831,45,1990,2023,0.11263214963404716,Financial Intermediary Services Indirectly Measured (FISIM) (constant LCU),Economic Policy & Debt: National accounts: Local currency at constant prices: Value added
+SI.RMT.COST.IB.ZS,823,105,2016,2023,0.11154784494442939,Average transaction cost of sending remittances to a specific country (%),Financial Sector: Access
+NY.GSR.NFCY.KN,801,28,1990,2023,0.10856600704798049,Net primary income (net income from abroad) (constant LCU),Economic Policy & Debt: National accounts: Local currency at constant prices: Aggregate indicators
+SM.POP.IDPC,789,76,2009,2023,0.1069395500135538,Internally displaced persons (IDPs) by country or territory of asylum / origin,Social Protection & Labor: Migration
+DC.ODA.TOTL.GN.ZS,788,32,1990,2017,0.10680401192735159,"Net ODA provided, total (% of GNI)",Economic Policy & Debt: Official development assistance
+FP.WPI.TOTL,756,45,1990,2023,0.10246679316888045,Wholesale price index (2010 = 100),Financial Sector: Exchange rates & prices
+SH.STA.BFED.ZS,689,148,1990,2020,0.09338574139333153,Exclusive breastfeeding (% of children under 6 months),Health: Nutrition
+DT.NFL.PNGB.CD,678,49,1990,2023,0.09189482244510708,"PNG, bonds (NFL, current US$)",Economic Policy & Debt: External debt: Net flows
+DC.DAC.LTUL.CD,669,98,2005,2023,0.09067497966928707,"Net bilateral aid flows from DAC donors, Lithuania (current US$)",Economic Policy & Debt: Official development assistance
+LP.EXP.DURS.MD,647,155,2007,2018,0.08769314177283817,"Lead time to export, median case (days)",Private Sector & Trade: Trade facilitation
+EN.POP.EL5M.RU.ZS,645,215,1990,2015,0.08742206560043372,Rural population living in areas where elevation is below 5 meters (% of total population),Environment: Land use
+EN.POP.EL5M.ZS,645,215,1990,2015,0.08742206560043372,Population living in areas where elevation is below 5 meters (% of total population),Environment: Land use
+EN.POP.EL5M.UR.ZS,645,215,1990,2015,0.08742206560043372,Urban population living in areas where elevation is below 5 meters (% of total population),Environment: Land use
+AG.LND.TOTL.UR.K2,645,215,1990,2015,0.08742206560043372,Urban land area (sq. km),Environment: Land use
+AG.LND.TOTL.RU.K2,645,215,1990,2015,0.08742206560043372,Rural land area (sq. km),Environment: Land use
+AG.LND.EL5M.ZS,645,215,1990,2015,0.08742206560043372,Land area where elevation is below 5 meters (% of total land area),Environment: Land use
+AG.LND.EL5M.UR.ZS,645,215,1990,2015,0.08742206560043372,Urban land area where elevation is below 5 meters (% of total land area),Environment: Land use
+AG.LND.EL5M.UR.K2,645,215,1990,2015,0.08742206560043372,Urban land area where elevation is below 5 meters (sq. km),Environment: Land use
+AG.LND.EL5M.RU.ZS,645,215,1990,2015,0.08742206560043372,Rural land area where elevation is below 5 meters (% of total land area),Environment: Land use
+AG.LND.EL5M.RU.K2,645,215,1990,2015,0.08742206560043372,Rural land area where elevation is below 5 meters (sq. km),Environment: Land use
+DC.DAC.SVKL.CD,640,81,2005,2023,0.08674437516942261,"Net bilateral aid flows from DAC donors, Slovak Republic (current US$)",Economic Policy & Debt: Official development assistance
+LP.IMP.DURS.MD,632,154,2007,2018,0.08566007047980483,"Lead time to import, median case (days)",Private Sector & Trade: Trade facilitation
+SP.UWT.TFRT,618,152,1990,2023,0.08376253727297371,Unmet need for contraception (% of married women ages 15-49),Health: Reproductive health
+HD_HCIP_HLTH_MA,615,205,2010,2020,0.08335592301436703,"Human capital index plus (HCI+): health pillar score, male (scale 0–50)",Public Sector: Policy & institutions
+HD_HCIP_HLTH_FE,615,205,2010,2020,0.08335592301436703,"Human capital index plus (HCI+): health pillar score, female (scale 0–50)",Public Sector: Policy & institutions
+HD_HCIP_HLTH_TO,615,205,2010,2020,0.08335592301436703,"Human capital index plus (HCI+): health pillar score, total (scale 0–50)",Public Sector: Policy & institutions
+SP.REG.DTHS.ZS,604,122,1992,2017,0.08186500406614258,Completeness of death registration with cause-of-death information (%),Health: Population: Dynamics
+IE.PPI.TRAN.CD,597,94,1990,2023,0.08091623746272703,Investment in transport with private participation (current US$),Private Sector & Trade: Private infrastructure investment
+SP.REG.BRTH.ZS,591,180,2000,2022,0.08010300894551368,Completeness of birth registration (%),Health: Population: Dynamics
+per_allsp.cov_pop_tot,588,130,1998,2023,0.07969639468690702,Coverage of social protection and labor programs (% of population),Social Protection & Labor: Performance
+DC.DAC.SVNL.CD,585,102,2008,2023,0.07928978042830036,"Net bilateral aid flows from DAC donors, Slovenia (current US$)",Economic Policy & Debt: Official development assistance
+SH.STA.ORTH,582,135,1990,2021,0.07888316616969368,Diarrhea treatment (% of children under 5 who received ORS packet),Health: Disease prevention
+IE.PPN.TRAN.CD,571,91,1990,2023,0.07739224722146923,Public private partnerships investment in transport (current US$),Private Sector & Trade: Private infrastructure investment
+FX.OWN.TOTL.ZS,566,161,2011,2022,0.07671455679045812,Account ownership at a financial institution or with a mobile-money-service provider (% of population ages 15+),Financial Sector: Access
+per_sa_allsa.cov_q3_tot,565,121,2000,2023,0.0765790187042559,Coverage of social safety net programs in 3rd quintile (% of population),Social Protection & Labor: Performance
+per_sa_allsa.cov_q1_tot,565,121,2000,2023,0.0765790187042559,Coverage of social safety net programs in poorest quintile (% of population),Social Protection & Labor: Performance
+per_sa_allsa.cov_q2_tot,565,121,2000,2023,0.0765790187042559,Coverage of social safety net programs in 2nd quintile (% of population),Social Protection & Labor: Performance
+per_sa_allsa.cov_pop_tot,565,121,2000,2023,0.0765790187042559,Coverage of social safety net programs (% of population),Social Protection & Labor: Performance
+per_sa_allsa.cov_q4_tot,565,121,2000,2023,0.0765790187042559,Coverage of social safety net programs in 4th quintile (% of population),Social Protection & Labor: Performance
+per_sa_allsa.cov_q5_tot,565,121,2000,2023,0.0765790187042559,Coverage of social safety net programs in richest quintile (% of population),Social Protection & Labor: Performance
+per_allsp.ben_q1_tot,544,123,1998,2023,0.07373271889400922,Benefit incidence of social protection and labor programs to poorest quintile (% of total SPL benefits),Social Protection & Labor: Performance
+per_allsp.adq_pop_tot,543,123,1998,2023,0.073597180807807,Adequacy of social protection and labor programs (% of total welfare of beneficiary households),Social Protection & Labor: Performance
+FX.OWN.TOTL.FE.ZS,540,159,2011,2022,0.07319056654920032,"Account ownership at a financial institution or with a mobile-money-service provider, female (% of population ages 15+)",Financial Sector: Access
+FX.OWN.TOTL.MA.ZS,540,159,2011,2022,0.07319056654920032,"Account ownership at a financial institution or with a mobile-money-service provider, male (% of population ages 15+)",Financial Sector: Access
+FX.OWN.TOTL.YG.ZS,540,159,2011,2022,0.07319056654920032,"Account ownership at a financial institution or with a mobile-money-service provider, young adults (% of population ages 15-24)",Financial Sector: Access
+FX.OWN.TOTL.OL.ZS,540,159,2011,2022,0.07319056654920032,"Account ownership at a financial institution or with a mobile-money-service provider, older adults (% of population ages 25+)",Financial Sector: Access
+FX.OWN.TOTL.PL.ZS,539,159,2011,2022,0.0730550284629981,"Account ownership at a financial institution or with a mobile-money-service provider, primary education or less (% of population ages 15+)",Financial Sector: Access
+FX.OWN.TOTL.SO.ZS,539,159,2011,2022,0.0730550284629981,"Account ownership at a financial institution or with a mobile-money-service provider, secondary education or more (% of population ages 15+)",Financial Sector: Access
+FX.OWN.TOTL.60.ZS,528,158,2011,2022,0.07156410951477366,"Account ownership at a financial institution or with a mobile-money-service provider, richest 60% (% of population ages 15+)",Financial Sector: Access
+FX.OWN.TOTL.40.ZS,528,158,2011,2022,0.07156410951477366,"Account ownership at a financial institution or with a mobile-money-service provider, poorest 40% (% of population ages 15+)",Financial Sector: Access
+per_si_allsi.cov_pop_tot,522,118,1999,2023,0.07075088099756031,Coverage of social insurance programs (% of population),Social Protection & Labor: Performance
+per_si_allsi.cov_q2_tot,522,118,1999,2023,0.07075088099756031,Coverage of social insurance programs in 2nd quintile (% of population),Social Protection & Labor: Performance
+per_si_allsi.cov_q4_tot,522,118,1999,2023,0.07075088099756031,Coverage of social insurance programs in 4th quintile (% of population),Social Protection & Labor: Performance
+per_si_allsi.cov_q5_tot,522,118,1999,2023,0.07075088099756031,Coverage of social insurance programs in richest quintile (% of population),Social Protection & Labor: Performance
+per_si_allsi.cov_q1_tot,522,118,1999,2023,0.07075088099756031,Coverage of social insurance programs in poorest quintile (% of population),Social Protection & Labor: Performance
+per_si_allsi.cov_q3_tot,522,118,1999,2023,0.07075088099756031,Coverage of social insurance programs in 3rd quintile (% of population),Social Protection & Labor: Performance
+HD_HCIP_OTJL_TO,516,183,2010,2020,0.06993765248034697,"Human capital index plus (HCI+): on-the-job learning pillar score, total (scale -30–87)",Public Sector: Policy & institutions
+VC.IDP.NWCV,513,71,2009,2023,0.06953103822174031,"Internally displaced persons, new displacement associated with conflict and violence (number of cases)",Public Sector: Conflict & fragility
+DT.NFL.UNPB.CD,506,71,2007,2023,0.06858227161832475,"Net official flows from UN agencies, UNPBF (current US$)",Economic Policy & Debt: Official development assistance
+per_si_allsi.ben_q1_tot,497,113,1999,2023,0.06736242884250475,Benefit incidence of social insurance programs to poorest quintile (% of total social insurance benefits),Social Protection & Labor: Performance
+per_si_allsi.adq_pop_tot,496,113,1999,2023,0.06722689075630252,Adequacy of social insurance programs (% of total welfare of beneficiary households),Social Protection & Labor: Performance
+per_sa_allsa.ben_q1_tot,480,107,2000,2023,0.06505828137706696,Benefit incidence of social safety net programs to poorest quintile (% of total safety net benefits),Social Protection & Labor: Performance
+per_sa_allsa.adq_pop_tot,479,107,2000,2023,0.06492274329086473,Adequacy of social safety net programs (% of total welfare of beneficiary households),Social Protection & Labor: Performance
+DC.DAC.ISLL.CD,467,80,1992,2023,0.06329628625643806,"Net bilateral aid flows from DAC donors, Iceland (current US$)",Economic Policy & Debt: Official development assistance
+SH.STA.ORCF.ZS,455,126,1990,2021,0.061669829222011384,Diarrhea treatment (% of children under 5 receiving oral rehydration and continued feeding),Health: Disease prevention
+DC.DAC.ESTL.CD,449,80,2005,2023,0.06085660070479805,"Net bilateral aid flows from DAC donors, Estonia (current US$)",Economic Policy & Debt: Official development assistance
+HD_HCIP_OTJL_MA,442,177,2010,2020,0.059907834101382486,"Human capital index plus (HCI+): on-the-job learning pillar score, male (scale -30–87)",Public Sector: Policy & institutions
+HD_HCIP_OTJL_FE,442,178,2010,2020,0.059907834101382486,"Human capital index plus (HCI+): on-the-job learning pillar score, female (scale -30–87)",Public Sector: Policy & institutions
+IC.FRM.BNKS.ZS,442,162,2002,2023,0.059907834101382486,Firms using banks to finance investment (% of firms),Private Sector & Trade: Business environment
+IC.FRM.TRNG.ZS,440,162,2002,2023,0.059636757928978046,Firms offering formal training (% of firms),Private Sector & Trade: Business environment
+IC.GOV.DURS.ZS,440,162,2002,2023,0.059636757928978046,Time spent dealing with the requirements of government regulations (% of senior management time),Private Sector & Trade: Business environment
+IC.TAX.GIFT.ZS,439,162,2002,2023,0.05950121984277582,Firms expected to give gifts in meetings with tax officials (% of firms),Private Sector & Trade: Business environment
+IC.FRM.CORR.ZS,436,162,2002,2023,0.05909460558416915,Informal payments to public officials (% of firms),Private Sector & Trade: Business environment
+IC.ELC.DURS,434,162,2002,2023,0.058823529411764705,Time to obtain an electrical connection (days),Private Sector & Trade: Business environment
+IC.CUS.DURS.IM,432,162,2002,2023,0.05855245323936026,Average time to clear imports through customs (days),Private Sector & Trade: Business environment
+EN.FSH.THRD.NO,430,215,2018,2022,0.05828137706695581,"Fish species, threatened",Environment: Biodiversity & protected areas
+EN.MAM.THRD.NO,430,215,2018,2022,0.05828137706695581,"Mammal species, threatened",Environment: Biodiversity & protected areas
+EN.BIR.THRD.NO,430,215,2018,2022,0.05828137706695581,"Bird species, threatened",Environment: Biodiversity & protected areas
+EN.HPT.THRD.NO,430,215,2018,2022,0.05828137706695581,"Plant species (higher), threatened",Environment: Biodiversity & protected areas
+IC.CUS.DURS.EX,429,158,2002,2023,0.058145838980753595,Average time to clear exports through customs (days),Private Sector & Trade: Business environment
+HD_HCIP_EDUC_TO,427,178,2010,2020,0.05787476280834915,"Human capital index plus (HCI+): education pillar score, total (scale 0–188)",Public Sector: Policy & institutions
+SH.STA.ARIC.ZS,422,123,2000,2021,0.05719707237733803,ARI treatment (% of children under 5 taken to a health provider),Health: Disease prevention
+DT.NFL.IMFC.CD,421,26,1990,2023,0.05706153429113581,"Net financial flows, IMF concessional (NFL, current US$)",Economic Policy & Debt: External debt: Net flows
+HD_HCIP_EDUC_MA,416,174,2010,2020,0.0563838438601247,"Human capital index plus (HCI+): education pillar score, male (scale 0–188)",Public Sector: Policy & institutions
+HD_HCIP_EDUC_FE,415,173,2010,2020,0.05624830577392247,"Human capital index plus (HCI+): education pillar score, female (scale 0–188)",Public Sector: Policy & institutions
+HD_HCIP_OVRL_TO,415,172,2010,2020,0.05624830577392247,"Human capital index plus (HCI+): overall score, total (scale 0–325)",Public Sector: Policy & institutions
+IC.FRM.BKWC.ZS,414,162,2002,2023,0.05611276768772025,Firms using banks to finance working capital (% of firms),Private Sector & Trade: Business environment
+IC.FRM.FEMO.ZS,406,162,2004,2023,0.05502846299810247,Firms with female participation in ownership (% of firms),Private Sector & Trade: Business environment
+SP.M18.2024.FE.ZS,387,141,1990,2023,0.05245323936026023,Women who were first married by age 18 (% of women ages 20-24),Gender: Agency
+SP.M15.2024.FE.ZS,384,138,1990,2023,0.05204662510165357,Women who were first married by age 15 (% of women ages 20-24),Gender: Agency
+SN.ITK.SALT.ZS,380,112,1994,2020,0.05150447275684467,Consumption of iodized salt (% of households),Health: Nutrition
+IC.FRM.DURS,375,161,2003,2023,0.05082678232583356,Time required to obtain an operating license (days),Private Sector & Trade: Business environment
+SI.RMT.COST.OB.ZS,373,48,2016,2023,0.050555706153429116,Average transaction cost of sending remittances from a specific country (%),Financial Sector: Access
+IC.FRM.BRIB.ZS,371,161,2006,2023,0.05028462998102467,Bribery incidence (% of firms experiencing at least one bribe payment request),Private Sector & Trade: Business environment
+HD_HCIP_OVRL_MA,370,167,2010,2020,0.050149091894822445,"Human capital index plus (HCI+): overall score, male (scale 0–325)",Public Sector: Policy & institutions
+HD_HCIP_OVRL_FE,369,166,2010,2020,0.05001355380862022,"Human capital index plus (HCI+): overall score, female (scale 0–325)",Public Sector: Policy & institutions
+SP.REG.BRTH.RU.ZS,362,120,2000,2021,0.049064787205204664,"Completeness of birth registration, rural (%)",Health: Population: Dynamics
+SP.REG.BRTH.UR.ZS,362,120,2000,2021,0.049064787205204664,"Completeness of birth registration, urban (%)",Health: Population: Dynamics
+IC.FRM.CMPU.ZS,361,161,2006,2023,0.04892924911900244,Firms competing against unregistered firms (% of firms),Private Sector & Trade: Business environment
+IC.TAX.METG,357,159,2006,2023,0.04838709677419355,Number of visits or required meetings with tax officials (average for affected firms),Private Sector & Trade: Business environment
+IC.FRM.METG.ZS,357,159,2006,2023,0.04838709677419355,Firms visited or required meetings with tax officials (% of firms),Private Sector & Trade: Business environment
+IC.FRM.EXS.ZS,357,159,2006,2023,0.04838709677419355,Firms exporting directly at least 10% of sales (% of firms),Private Sector & Trade: Business environment
+IC.FRM.FO.ZS,356,159,2006,2023,0.048251558687991324,Firms with at least 10% foreign ownership,Private Sector & Trade: Business environment
+IC.ELC.OUTG.ZS,356,159,2006,2023,0.048251558687991324,Firms experiencing electrical outages (% of firms),Private Sector & Trade: Business environment
+IC.FRM.OUTG.ZS,356,159,2006,2023,0.048251558687991324,Value lost due to electrical outages (% of sales for affected firms),Private Sector & Trade: Business environment
+IC.FRM.BNKL.ZS,356,159,2006,2023,0.048251558687991324,Firms with a bank loan/line of credit (% of firms),Private Sector & Trade: Business environment
+IC.FRM.FREG.ZS,345,159,2006,2023,0.04676063973976687,Firms formally registered when operations started (% of firms),Private Sector & Trade: Business environment
+SP.HOU.FEMA.ZS,331,78,1990,2023,0.04486310653293576,Female headed households (% of households),Health: Population: Dynamics
+SP.MTR.1519.ZS,328,79,1990,2023,0.04445649227432909,Teenage mothers (% of women ages 15-19 who have had children or are currently pregnant),Health: Reproductive health
+DT.ODA.OATL.CD,326,40,1990,2021,0.04418541610192464,Net official aid received (current US$),Economic Policy & Debt: Official development assistance
+DT.ODA.OATL.KD,326,40,1990,2021,0.04418541610192464,Net official aid received (constant 2023 US$),Economic Policy & Debt: Official development assistance
+SE.LPV.PRIM,317,125,2001,2023,0.042965573326104636,Learning poverty: Share of Children at the End-of-Primary age below minimum reading proficiency adjusted by Out-of-School Children (%),Education: Outcomes
+SE.LPV.PRIM.LD,317,125,2001,2023,0.042965573326104636,Pupils below minimum reading proficiency at end of primary (%). Low GAML threshold,Education: Outcomes
+SE.LPV.PRIM.SD,317,125,2001,2023,0.042965573326104636,Primary school age children out-of-school (%),Education: Outcomes
+IC.FRM.FEMM.ZS,308,156,2007,2023,0.04174573055028463,Firms with female top manager (% of firms),Private Sector & Trade: Business environment
+IE.PPI.ICTI.CD,296,110,1990,2023,0.04011927351585796,Investment in ICT with private participation (current US$),Private Sector & Trade: Private infrastructure investment
+SH.MLR.TRET.ZS,295,74,1998,2021,0.039983735429655734,Children with fever receiving antimalarial drugs (% of children under age 5 with fever),Health: Disease prevention
+SH.MED.SAOP.P5,295,176,2008,2018,0.039983735429655734,"Specialist surgical workforce (per 100,000 population)",Health: Health systems
+SH.MLR.NETS.ZS,287,66,1999,2021,0.03889943074003795,Use of insecticide-treated bed nets (% of under-5 population),Health: Disease prevention
+SH.FPL.SATM.ZS,286,78,1990,2023,0.03876389265383573,Demand for family planning satisfied by modern methods (% of married women with demand for family planning),Health: Reproductive health
+DT.NFL.CERF.CD,286,81,2017,2023,0.03876389265383573,"Net official flows from UN agencies, CERF (current US$)",Economic Policy & Debt: Official development assistance
+SP.DYN.WFRT,283,78,1990,2023,0.03835727839522906,Wanted fertility rate (births per woman),Health: Reproductive health
+SL.TLF.0714.WK.ZS,282,100,1994,2016,0.038221740309026836,"Children in employment, work only (% of children in employment, ages 7-14)",Social Protection & Labor: Economic activity
+SL.TLF.0714.ZS,281,100,1994,2016,0.03808620222282461,"Children in employment, total (% of children ages 7-14)",Social Protection & Labor: Economic activity
+SL.TLF.0714.SW.ZS,281,100,1994,2016,0.03808620222282461,"Children in employment, study and work (% of children in employment, ages 7-14)",Social Protection & Labor: Economic activity
+SL.TLF.0714.FE.ZS,281,100,1994,2016,0.03808620222282461,"Children in employment, female (% of female children ages 7-14)",Social Protection & Labor: Economic activity
+SL.TLF.0714.MA.ZS,281,100,1994,2016,0.03808620222282461,"Children in employment, male (% of male children ages 7-14)",Social Protection & Labor: Economic activity
+per_lm_alllm.cov_q3_tot,273,68,2002,2023,0.03700189753320683,Coverage of unemployment benefits and ALMP in 3rd quintile (% of population),Social Protection & Labor: Performance
+per_lm_alllm.cov_pop_tot,273,68,2002,2023,0.03700189753320683,Coverage of unemployment benefits and ALMP (% of population),Social Protection & Labor: Performance
+per_lm_alllm.cov_q4_tot,273,68,2002,2023,0.03700189753320683,Coverage of unemployment benefits and ALMP in 4th quintile (% of population),Social Protection & Labor: Performance
+per_lm_alllm.cov_q5_tot,273,68,2002,2023,0.03700189753320683,Coverage of unemployment benefits and ALMP in richest quintile (% of population),Social Protection & Labor: Performance
+per_lm_alllm.cov_q1_tot,272,68,2002,2023,0.03686635944700461,Coverage of unemployment benefits and ALMP in poorest quintile (% of population),Social Protection & Labor: Performance
+per_lm_alllm.cov_q2_tot,272,68,2002,2023,0.03686635944700461,Coverage of unemployment benefits and ALMP in 2nd quintile (% of population),Social Protection & Labor: Performance
+IC.FRM.NPRD.ZS,263,148,2006,2023,0.035646516671184604,"Firms that introduced a new product/service and process, and spent on R&D",Private Sector & Trade: Business environment
+SP.REG.BRTH.MA.ZS,258,167,2003,2021,0.03496882624017349,"Completeness of birth registration, male (%)",Health: Population: Dynamics
+SP.REG.BRTH.FE.ZS,258,167,2003,2021,0.03496882624017349,"Completeness of birth registration, female (%)",Health: Population: Dynamics
+SE.LPV.PRIM.SD.MA,239,95,2001,2023,0.032393602602331255,Male primary school age children out-of-school (%),Education: Outcomes
+SE.LPV.PRIM.FE,239,95,2001,2023,0.032393602602331255,Learning poverty: Share of Female Children at the End-of-Primary age below minimum reading proficiency adjusted by Out-of-School Children (%),Education: Outcomes
+DT.NFL.SPRP.CD,239,125,2021,2023,0.032393602602331255,"Net official flows from UN agencies, SPRP (current US$)",Economic Policy & Debt: Official development assistance
+SE.LPV.PRIM.SD.FE,239,95,2001,2023,0.032393602602331255,Female primary school age children out-of-school (%),Education: Outcomes
+SE.LPV.PRIM.LD.FE,239,95,2001,2023,0.032393602602331255,Female pupils below minimum reading proficiency at end of primary (%). Low GAML threshold,Education: Outcomes
+SE.LPV.PRIM.LD.MA,239,95,2001,2023,0.032393602602331255,Male pupils below minimum reading proficiency at end of primary (%). Low GAML threshold,Education: Outcomes
+SE.LPV.PRIM.MA,239,95,2001,2023,0.032393602602331255,Learning poverty: Share of Male Children at the End-of-Primary age below minimum reading proficiency adjusted by Out-of-School Children (%),Education: Outcomes
+IE.PPI.WATR.CD,238,50,1991,2023,0.03225806451612903,Investment in water and sanitation with private participation (current US$),Private Sector & Trade: Private infrastructure investment
+DT.NFL.UNWN.CD,237,86,2021,2023,0.03212252642992681,"Net official flows from UN agencies, UNWOMEN (current US$)",Economic Policy & Debt: Official development assistance
+IE.PPN.WATR.CD,233,49,1991,2023,0.03158037408511792,Public private partnerships investment in water and sanitation (current US$),Private Sector & Trade: Private infrastructure investment
+SH.STA.DIAB.ZS,220,203,2000,2011,0.029818378964489023,Diabetes prevalence (% of population ages 20 to 79),Health: Risk factors
+SI.SPR.PCAP,216,123,2004,2023,0.02927622661968013,"Survey mean consumption or income per capita, total population (2021 PPP $ per day)",Poverty: Shared prosperity
+SI.SPR.PC40,216,123,2004,2023,0.02927622661968013,"Survey mean consumption or income per capita, bottom 40% of population (2021 PPP $ per day)",Poverty: Shared prosperity
+DT.NFL.UNIDO.CD,202,73,2020,2023,0.02737869341284901,"Net official flows from UN agencies, UNIDO (current US$)",Economic Policy & Debt: Official development assistance
+SH.MED.CMHW.P3,198,65,1990,2016,0.02683654106804012,"Community health workers (per 1,000 people)",Health: Health systems
+SG.VAW.NEGL.ZS,193,72,1999,2023,0.026158850637029007,Women who believe a husband is justified in beating his wife when she neglects the children (%),Gender: Health
+SG.VAW.REAS.ZS,193,72,1999,2023,0.026158850637029007,Women who believe a husband is justified in beating his wife (any of five reasons) (%),Gender: Health
+SG.VAW.GOES.ZS,191,72,1999,2023,0.02588777446462456,Women who believe a husband is justified in beating his wife when she goes out without telling him (%),Gender: Health
+SG.VAW.ARGU.ZS,190,71,1999,2023,0.025752236378422336,Women who believe a husband is justified in beating his wife when she argues with him (%),Gender: Health
+SG.VAW.REFU.ZS,188,71,1999,2023,0.02548116020601789,Women who believe a husband is justified in beating his wife when she refuses sex with him (%),Gender: Health
+SG.VAW.BURN.ZS,188,71,1999,2023,0.02548116020601789,Women who believe a husband is justified in beating his wife when she burns the food (%),Gender: Health
+SG.DMK.ALLD.FN.ZS,187,70,1999,2023,0.02534562211981567,"Women participating in the three decisions (own health care, major household purchases, and visiting family) (% of women age 15-49)",Gender: Public life & decision making
+SH.STA.WASH.P5,183,183,2019,2019,0.024803469775006776,"Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene (per 100,000 population)",Health: Mortality
+SH.STA.AIRP.FE.P5,183,183,2019,2019,0.024803469775006776,"Mortality rate attributed to household and ambient air pollution, age-standardized, female (per 100,000 female population)",Health: Mortality
+SH.STA.AIRP.MA.P5,183,183,2019,2019,0.024803469775006776,"Mortality rate attributed to household and ambient air pollution, age-standardized, male (per 100,000 male population)",Health: Mortality
+SH.STA.AIRP.P5,183,183,2019,2019,0.024803469775006776,"Mortality rate attributed to household and ambient air pollution, age-standardized (per 100,000 population)",Health: Mortality
+SL.TLF.0714.SW.FE.ZS,182,101,1994,2016,0.024667931688804556,"Children in employment, study and work, female (% of female children in employment, ages 7-14)",Social Protection & Labor: Economic activity
+SL.TLF.0714.WK.FE.ZS,182,101,1994,2016,0.024667931688804556,"Children in employment, work only, female (% of female children in employment, ages 7-14)",Social Protection & Labor: Economic activity
+SL.TLF.0714.WK.MA.ZS,182,101,1994,2016,0.024667931688804556,"Children in employment, work only, male (% of male children in employment, ages 7-14)",Social Protection & Labor: Economic activity
+SL.TLF.0714.SW.MA.ZS,182,101,1994,2016,0.024667931688804556,"Children in employment, study and work, male (% of male children in employment, ages 7-14)",Social Protection & Labor: Economic activity
+DT.NFL.SDGF.CD,181,109,2021,2023,0.024532393602602332,"Net official flows from UN agencies, SDGFUND (current US$)",Economic Policy & Debt: Official development assistance
+EN.CLC.MDAT.ZS,168,168,2009,2009,0.022770398481973434,"Droughts, floods, extreme temperatures (% of population, average 1990-2009)",Environment: Land use
+SH.SGR.PROC.P5,166,123,2002,2023,0.022499322309568987,"Number of surgical procedures (per 100,000 population)",Health: Health systems
+IC.FRM.CRDC.FL.ZS,165,124,2013,2023,0.022363784223366767,Firms that are fully credit constrained (% of firms),Private Sector & Trade: Business environment
+IC.FRM.CRDC.PT.ZS,165,124,2013,2023,0.022363784223366767,Firms that are partially credit constrained (% of firms),Private Sector & Trade: Business environment
+SL.FAM.0714.ZS,164,95,1999,2016,0.022228246137164544,"Children in employment, unpaid family workers (% of children in employment, ages 7-14)",Social Protection & Labor: Economic activity
+SL.FAM.0714.FE.ZS,164,95,1999,2016,0.022228246137164544,"Children in employment, unpaid family workers, female (% of female children in employment, ages 7-14)",Social Protection & Labor: Economic activity
+SL.FAM.0714.MA.ZS,164,95,1999,2016,0.022228246137164544,"Children in employment, unpaid family workers, male (% of male children in employment, ages 7-14)",Social Protection & Labor: Economic activity
+SH.CON.1524.FE.ZS,162,70,1994,2015,0.021957169964760097,"Condom use, population ages 15-24, female (% of females ages 15-24)",Health: Disease prevention
+SL.WAG.0714.ZS,162,93,1999,2016,0.021957169964760097,"Children in employment, wage workers (% of children in employment, ages 7-14)",Social Protection & Labor: Economic activity
+SL.WAG.0714.FE.ZS,162,93,1999,2016,0.021957169964760097,"Children in employment, wage workers, female (% of female children in employment, ages 7-14)",Social Protection & Labor: Economic activity
+SL.WAG.0714.MA.ZS,162,93,1999,2016,0.021957169964760097,"Children in employment, wage workers, male (% of male children in employment, ages 7-14)",Social Protection & Labor: Economic activity
+SL.AGR.0714.FE.ZS,150,65,1998,2016,0.020330712930333422,"Child employment in agriculture, female (% of female economically active children ages 7-14)",Social Protection & Labor: Economic activity
+SL.SRV.0714.FE.ZS,150,65,1998,2016,0.020330712930333422,"Child employment in services, female (% of female economically active children ages 7-14)",Social Protection & Labor: Economic activity
+SL.AGR.0714.MA.ZS,150,65,1998,2016,0.020330712930333422,"Child employment in agriculture, male (% of male economically active children ages 7-14)",Social Protection & Labor: Economic activity
+SL.SRV.0714.MA.ZS,150,65,1998,2016,0.020330712930333422,"Child employment in services, male (% of male economically active children ages 7-14)",Social Protection & Labor: Economic activity
+SL.MNF.0714.FE.ZS,148,63,1998,2016,0.02005963675792898,"Child employment in manufacturing, female (% of female economically active children ages 7-14)",Social Protection & Labor: Economic activity
+SL.MNF.0714.MA.ZS,148,63,1998,2016,0.02005963675792898,"Child employment in manufacturing, male (% of male economically active children ages 7-14)",Social Protection & Labor: Economic activity
+SL.AGR.0714.ZS,142,65,1998,2016,0.01924640824071564,Child employment in agriculture (% of economically active children ages 7-14),Social Protection & Labor: Economic activity
+SL.SRV.0714.ZS,142,65,1998,2016,0.01924640824071564,Child employment in services (% of economically active children ages 7-14),Social Protection & Labor: Economic activity
+SL.MNF.0714.ZS,141,65,1998,2016,0.019110870154513418,Child employment in manufacturing (% of economically active children ages 7-14),Social Protection & Labor: Economic activity
+SH.CON.1524.MA.ZS,136,60,1994,2014,0.018433179723502304,"Condom use, population ages 15-24, male (% of males ages 15-24)",Health: Disease prevention
+SG.DMK.SRCR.FN.ZS,136,80,2006,2023,0.018433179723502304,"Women making their own informed decisions regarding sexual relations, contraceptive use and reproductive health care  (% of women age 15-49)",Gender: Public life & decision making
+SM.POP.RRWA.EA,136,4,1990,2023,0.018433179723502304,Refugees under the mandate of the UNRWA by country or territory of asylum,Social Protection & Labor: Migration
+IE.PPN.ICTI.CD,135,73,1990,2023,0.01829764163730008,Public private partnerships investment in ICT (current US$),Private Sector & Trade: Private infrastructure investment
+SL.TLF.0714.SW.MA.TM,132,93,1999,2016,0.017891027378693414,"Average working hours of children, study and work, male, ages 7-14 (hours per week)",Social Protection & Labor: Economic activity
+SL.TLF.0714.SW.FE.TM,132,93,1999,2016,0.017891027378693414,"Average working hours of children, study and work, female, ages 7-14 (hours per week)",Social Protection & Labor: Economic activity
+SL.TLF.0714.SW.TM,132,93,1999,2016,0.017891027378693414,"Average working hours of children, study and work, ages 7-14 (hours per week)",Social Protection & Labor: Economic activity
+SM.POP.OPIP.EA,128,24,2018,2023,0.01734887503388452,Other people in need of international protection by country or territory of asylum,Social Protection & Labor: Migration
+DT.NFL.UNRW.CD,127,4,1992,2023,0.0172133369476823,"Net official flows from UN agencies, UNRWA (current US$)",Economic Policy & Debt: Official development assistance
+SL.TLF.0714.WK.TM,126,88,1999,2016,0.017077798861480076,"Average working hours of children, working only, ages 7-14 (hours per week)",Social Protection & Labor: Economic activity
+SL.TLF.0714.WK.MA.TM,126,88,1999,2016,0.017077798861480076,"Average working hours of children, working only, male, ages 7-14 (hours per week)",Social Protection & Labor: Economic activity
+SL.TLF.0714.WK.FE.TM,124,86,1999,2016,0.01680672268907563,"Average working hours of children, working only, female, ages 7-14 (hours per week)",Social Protection & Labor: Economic activity
+DT.NFL.WITC.CD,113,72,2020,2022,0.015315803740851178,"Net official flows from UN agencies, WTO-ITC (current US$)",Economic Policy & Debt: Official development assistance
+IC.MNG.IND,113,96,2018,2023,0.015315803740851178,Management practices index,Private Sector & Trade: Business environment
+per_lm_alllm.adq_pop_tot,113,32,2005,2022,0.015315803740851178,Adequacy of unemployment benefits and ALMP (% of total welfare of beneficiary households),Social Protection & Labor: Performance
+per_lm_alllm.ben_q1_tot,113,32,2005,2022,0.015315803740851178,Benefit incidence of unemployment benefits and ALMP to poorest quintile (% of total U/ALMP benefits),Social Protection & Labor: Performance
+SG.VAW.1549.ZS,106,106,2000,2017,0.01436703713743562,Proportion of women subjected to physical and/or sexual violence in the last 12 months (% of ever-partnered women ages 15-49),Gender: Health
+SI.SPR.PC40.ZG,103,103,2010,2023,0.01396042287882895,"Annualized average growth rate in per capita real survey mean consumption or income, bottom 40% of population (%)",Poverty: Shared prosperity
+SI.SPR.PCAP.ZG,103,103,2010,2023,0.01396042287882895,"Annualized average growth rate in per capita real survey mean consumption or income, total population (%)",Poverty: Shared prosperity
+SI.POV.MPUN,100,100,2014,2023,0.013553808620222282,Multidimensional poverty headcount ratio (UNDP & OPHI) (% of population),Poverty: Poverty rates
+SL.SLF.0714.ZS,98,58,1999,2016,0.013282732447817837,"Children in employment, self-employed (% of children in employment, ages 7-14)",Social Protection & Labor: Economic activity
+SL.SLF.0714.MA.ZS,98,58,1999,2016,0.013282732447817837,"Children in employment, self-employed, male (% of male children in employment, ages 7-14)",Social Protection & Labor: Economic activity
+SL.SLF.0714.FE.ZS,98,58,1999,2016,0.013282732447817837,"Children in employment, self-employed, female (% of female children in employment, ages 7-14)",Social Protection & Labor: Economic activity
+SH.STA.FGMS.ZS,91,30,1990,2023,0.012333965844402278,Female genital mutilation prevalence (%),Health: Risk factors
+IC.FRM.LOTM.ZS,91,80,2009,2023,0.012333965844402278,Firms where largest owner is also the top manager (% of firms),Private Sector & Trade: Business environment
+EN.CLC.DRSK.XQ,83,83,2011,2011,0.011249661154784494,Disaster risk reduction progress score (1-5 scale; 5=best),Environment: Land use
+DT.NFL.UNCV.CD,78,59,2021,2022,0.01057197072377338,"Net official flows from UN agencies, UNCOVID (current US$)",Economic Policy & Debt: Official development assistance
+SG.TIM.UWRK.MA,65,27,2000,2023,0.008809975603144483,"Proportion of time spent on unpaid domestic and care work, male (% of 24 hour day)",Gender: Participation & access
+SG.TIM.UWRK.FE,65,27,2000,2023,0.008809975603144483,"Proportion of time spent on unpaid domestic and care work, female (% of 24 hour day)",Gender: Participation & access
+DT.NFL.UNCD.CD,59,17,2020,2023,0.007996747085931146,"Net official flows from UN agencies, UNCDF (current US$)",Economic Policy & Debt: Official development assistance
+IC.FRM.CDP.ZS,50,50,2021,2023,0.006776904310111141,Firms that use a third party to resolve commercial disputes (% of firms),Private Sector & Trade: Business environment
+IC.FRM.CO2.ZS,50,50,2021,2023,0.006776904310111141,Firms monitoring own CO2 emissions (% of firms),Private Sector & Trade: Business environment
+IC.FRM.TAXE.ZS,50,50,2021,2023,0.006776904310111141,Firms filling taxes electronically (% of firms),Private Sector & Trade: Business environment
+IC.FRM.ENGM.ZS,48,48,2021,2023,0.006505828137706696,Firms adopting energy management measures to reduce emissions (% of firms),Private Sector & Trade: Business environment
+SM.POP.RRWA.EO,34,1,1990,2023,0.004608294930875576,Refugees under the mandate of the UNRWA by country or territory of origin,Social Protection & Labor: Migration
+DT.NFL.UNEP.CD,27,27,2023,2023,0.003659528327460016,"Net official flows from UN agencies, UNEP (current US$)",Economic Policy & Debt: Official development assistance
+DT.NFL.UNEC.CD,22,7,2010,2017,0.0029818378964489023,"Net official flows from UN agencies, UNECE (current US$)",Economic Policy & Debt: Official development assistance
+SM.POP.OPIP.EO,6,1,2018,2023,0.000813228517213337,Other people in need of international protection by country or territory of origin,Social Protection & Labor: Migration
+DT.NFL.UNWT.CD,3,3,2016,2016,0.0004066142586066685,"Net official flows from UN agencies, UNWTO (current US$)",Economic Policy & Debt: Official development assistance
+DT.NFL.UNCTAD.CD,2,2,2020,2020,0.0002710761724044456,"Net official flows from UN agencies, UNCTAD (current US$)",Economic Policy & Debt: Official development assistance

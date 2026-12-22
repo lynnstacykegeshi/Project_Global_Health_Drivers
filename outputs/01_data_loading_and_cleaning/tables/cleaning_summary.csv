@@ -1,0 +1,23 @@
+source,step,rows
+wdi,raw indicator-country rows,398202
+wdi,"observed values, 1990-2023, countries only",5446205
+wdi,indicators kept (1447 before),908
+wdi,observed values for kept indicators,4797819
+wdi,"panel rows, 1990-2023",7378
+oecd_regional_health_status,raw rows,563236
+oecd_regional_life_expectancy,raw rows,141969
+oecd_regional_health_status,raw,563236
+oecd_regional_health_status,sex total only,288490
+oecd_regional_health_status,rows with a value,288490
+oecd_regional_health_status,implausible life expectancy removed,288477
+oecd_regional_health_status,duplicates removed,288477
+oecd_regional_life_expectancy,raw,141969
+oecd_regional_life_expectancy,sex total only,48187
+oecd_regional_life_expectancy,rows with a value,48187
+oecd_regional_life_expectancy,implausible life expectancy removed,48174
+oecd_regional_life_expectancy,duplicates removed,48174
+wdi,"panel rows, 2000-2021",4774
+wdi,panel rows kept after row filter,4289
+wdi,indicators kept after window filter,750
+oecd_regional_health_status,"rows kept, up to 2020",250011
+oecd_regional_life_expectancy,"rows kept, up to 2020",43845

@@ -1,0 +1,11 @@
+dataset,after_step,rows
+oecd_regional_health_status,raw,563236
+oecd_regional_health_status,sex total only,288490
+oecd_regional_health_status,rows with a value,288490
+oecd_regional_health_status,implausible life expectancy removed,288477
+oecd_regional_health_status,duplicates removed,288477
+oecd_regional_life_expectancy,raw,141969
+oecd_regional_life_expectancy,sex total only,48187
+oecd_regional_life_expectancy,rows with a value,48187
+oecd_regional_life_expectancy,implausible life expectancy removed,48174
+oecd_regional_life_expectancy,duplicates removed,48174
