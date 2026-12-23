@@ -1,0 +1,16 @@
+indicator,name,coefficient
+TM.VAL.MRCH.R6.ZS,Merchandise imports from low- and middle-income economi,-1.213
+SH.TBS.INCD,"Incidence of tuberculosis (per 100,000 people)",-0.911
+SP.POP.80UP.MA.5Y,"Population ages 80 and above, male (% of male populatio",0.908
+SH.HIV.INCD.TL.P3,"Incidence of HIV, all (per 1,000 uninfected population)",-0.842
+SP.DYN.CBRT.IN,"Birth rate, crude (per 1,000 people)",-0.758
+SH.DYN.AIDS.FE.ZS,Women's share of population ages 15+ living with HIV (%,-0.664
+SP.DYN.TFRT.IN,"Fertility rate, total (births per woman)",-0.651
+NY.ADJ.DPEM.GN.ZS,"Adjusted savings, particulate emission damage (% of GNI",-0.637
+SH_UHC_SCI_ID,UHC service coverage sub-index on infectious diseases,0.636
+SH.ANM.CHLD.ZS,Prevalence of anemia among children (% of children ages,-0.58
+SH.IMM.IDPT,"Immunization, DPT (% of children ages 12-23 months)",0.58
+EG.ELC.ACCS.UR.ZS,"Access to electricity, urban (% of urban population)",0.535
+SH.HIV.ARTC.ZS,Antiretroviral therapy coverage (% of people living wit,0.516
+DT.ODA.ODAT.PC.ZS,Net ODA received per capita (current US$),-0.448
+SP.POP.GROW,Population growth (annual %),0.403

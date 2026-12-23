@@ -1,0 +1,5 @@
+Income Group,Median by income group and year,"Ridge, drivers","Lasso, all predictors","LightGBM, drivers","LightGBM, all predictors"
+Low income,6.06,4.59,3.79,4.9,4.09
+Lower middle income,6.81,5.26,2.69,4.81,2.93
+Upper middle income,4.85,3.85,2.59,3.77,2.88
+High income,4.38,2.97,2.47,2.38,2.26

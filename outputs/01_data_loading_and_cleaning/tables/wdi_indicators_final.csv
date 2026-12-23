@@ -198,7 +198,7 @@ NY.ADJ.DNGY.CD,6543,207,1990,2021,0.886825698021144,"Adjusted savings, energy de
 TM.VAL.MRCH.R1.ZS,6534,205,1990,2023,0.885605855245324,Merchandise imports from low- and middle-income economies in East Asia & Pacific (% of total merchandise imports),Private Sector & Trade: Imports,0.074
 EG.ELC.ACCS.ZS,6532,216,1990,2023,0.8853347790729195,Access to electricity (% of population),Environment: Energy production & use,0.014
 EN.GHG.CH4.FE.MT.CE.AR5,6528,192,1990,2023,0.8847926267281107,Methane (CH4) emissions from Fugitive Emissions (Energy) (Mt CO2e),Environment: Emissions,0.115
-TM.VAL.MRCH.OR.ZS,6527,205,1990,2023,0.8846570886419084,Merchandise imports from low- and middle-income economies outside region (% of total merchandise imports),Private Sector & Trade: Imports,0.072
+TM.VAL.MRCH.OR.ZS,6527,205,1990,2023,0.8846570886419084,Merchandise imports from low- and middle-income economies outside region (% of total merchandise imports),Private Sector & Trade: Imports,0.073
 BX.KLT.DINV.CD.WD,6512,205,1990,2023,0.8826240173488751,"Foreign direct investment, net inflows (BoP, current US$)",Economic Policy & Debt: Balance of payments: Capital & financial account,0.092
 NY.GNP.PCAP.PP.CD,6487,202,1990,2023,0.8792355651938195,"GNI per capita, PPP (current international $)",Economic Policy & Debt: Purchasing power parity,0.11
 EG.ELC.ACCS.UR.ZS,6484,214,1990,2023,0.8788289509352128,"Access to electricity, urban (% of urban population)",Environment: Energy production & use,0.024
@@ -302,7 +302,7 @@ TX.VAL.MRCH.R5.ZS,6068,205,1990,2023,0.8224451070750881,Merchandise exports to l
 TX.VAL.MRCH.R3.ZS,6055,205,1990,2023,0.8206831119544592,Merchandise exports to low- and middle-income economies in Latin America & the Caribbean (% of total merchandise exports),Private Sector & Trade: Exports,0.124
 NY.GDP.PETR.RT.ZS,6054,200,1990,2021,0.8205475738682569,Oil rents (% of GDP),Environment: Natural resources contribution to GDP,0.105
 NY.GDP.COAL.RT.ZS,6042,200,1990,2021,0.8189211168338303,Coal rents (% of GDP),Environment: Natural resources contribution to GDP,0.106
-IT.NET.USER.ZS,6028,213,1990,2023,0.8170235836269992,Individuals using the Internet (% of population),Infrastructure: Communications,0.09
+IT.NET.USER.ZS,6028,213,1990,2023,0.8170235836269992,Individuals using the Internet (% of population),Infrastructure: Communications,0.091
 NY.ADJ.DMIN.GN.ZS,6028,208,1990,2021,0.8170235836269992,"Adjusted savings, mineral depletion (% of GNI)",Economic Policy & Debt: National accounts: Adjusted savings & income,0.098
 NY.TRF.NCTR.CD,6018,202,1990,2023,0.815668202764977,Net secondary income (net current transfers from abroad) (current US$),Economic Policy & Debt: National accounts: US$ at current prices: Aggregate indicators,0.127
 PA.NUS.PRVT.PP,6018,209,1990,2023,0.815668202764977,"PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $)",Economic Policy & Debt: Purchasing power parity,0.123
@@ -323,7 +323,7 @@ EG.ELC.RNWX.ZS,5913,209,1990,2021,0.8014367037137435,"Electricity production fro
 AG.LND.PRCP.MM,5910,182,1990,2022,0.8010300894551369,Average precipitation in depth (mm per year),Environment: Land use,0.166
 FP.CPI.TOTL,5908,192,1990,2023,0.8007590132827325,Consumer price index (2010 = 100),Financial Sector: Exchange rates & prices,0.158
 SM.POP.RHCR.EO,5889,201,1990,2023,0.7981837896448902,Refugees under the mandate of the UNHCR by country or territory of origin,Social Protection & Labor: Migration,0.142
-NV.AGR.TOTL.KD,5885,200,1990,2023,0.7976416373000813,"Agriculture, forestry, and fishing, value added (constant 2015 US$)",Economic Policy & Debt: National accounts: US$ at constant 2015 prices: Value added,0.143
+NV.AGR.TOTL.KD,5885,200,1990,2023,0.7976416373000813,"Agriculture, forestry, and fishing, value added (constant 2015 US$)",Economic Policy & Debt: National accounts: US$ at constant 2015 prices: Value added,0.144
 TX.VAL.MRCH.R4.ZS,5874,204,1990,2023,0.7961507183518569,Merchandise exports to low- and middle-income economies in Middle East & North Africa (% of total merchandise exports),Private Sector & Trade: Exports,0.15
 NY.TAX.NIND.CN,5872,200,1990,2023,0.7958796421794524,Taxes less subsidies on products (current LCU),Economic Policy & Debt: National accounts: Local currency at current prices: Aggregate indicators,0.144
 NY.ADJ.DNGY.GN.ZS,5869,200,1990,2021,0.7954730279208457,"Adjusted savings, energy depletion (% of GNI)",Economic Policy & Debt: National accounts: Adjusted savings & income,0.126
@@ -338,28 +338,28 @@ SH.DYN.AIDS.FE.ZS,5837,172,1990,2023,0.7911358091623746,Women's share of populat
 NV.IND.MANF.CD,5837,204,1990,2023,0.7911358091623746,"Manufacturing, value added (current US$)",Economic Policy & Debt: National accounts: US$ at current prices: Value added,0.143
 NY.ADJ.AEDU.CD,5813,196,1990,2021,0.7878828950935213,"Adjusted savings, education expenditure (current US$)",Economic Policy & Debt: National accounts: Adjusted savings & income,0.138
 NV.SRV.TOTL.KN,5813,200,1990,2023,0.7878828950935213,"Services, value added (constant LCU)",Economic Policy & Debt: National accounts: Local currency at constant prices: Value added,0.143
-NE.EXP.GNFS.CN,5798,193,1990,2023,0.785849823800488,Exports of goods and services (current LCU),Economic Policy & Debt: National accounts: Local currency at current prices: Expenditure on GDP,0.182
-NE.RSB.GNFS.ZS,5798,193,1990,2023,0.785849823800488,External balance on goods and services (% of GDP),Economic Policy & Debt: National accounts: Shares of GDP & other,0.182
-NE.EXP.GNFS.ZS,5798,193,1990,2023,0.785849823800488,Exports of goods and services (% of GDP),Economic Policy & Debt: National accounts: Shares of GDP & other,0.182
-NE.IMP.GNFS.ZS,5798,193,1990,2023,0.785849823800488,Imports of goods and services (% of GDP),Economic Policy & Debt: National accounts: Shares of GDP & other,0.182
-NE.RSB.GNFS.CN,5798,193,1990,2023,0.785849823800488,External balance on goods and services (current LCU),Economic Policy & Debt: National accounts: Local currency at current prices: Expenditure on GDP,0.182
+NE.EXP.GNFS.CN,5798,193,1990,2023,0.785849823800488,Exports of goods and services (current LCU),Economic Policy & Debt: National accounts: Local currency at current prices: Expenditure on GDP,0.183
+NE.RSB.GNFS.ZS,5798,193,1990,2023,0.785849823800488,External balance on goods and services (% of GDP),Economic Policy & Debt: National accounts: Shares of GDP & other,0.183
+NE.EXP.GNFS.ZS,5798,193,1990,2023,0.785849823800488,Exports of goods and services (% of GDP),Economic Policy & Debt: National accounts: Shares of GDP & other,0.183
+NE.IMP.GNFS.ZS,5798,193,1990,2023,0.785849823800488,Imports of goods and services (% of GDP),Economic Policy & Debt: National accounts: Shares of GDP & other,0.183
+NE.RSB.GNFS.CN,5798,193,1990,2023,0.785849823800488,External balance on goods and services (current LCU),Economic Policy & Debt: National accounts: Local currency at current prices: Expenditure on GDP,0.183
 TX.UVI.MRCH.XD.WD,5798,208,1990,2023,0.785849823800488,Export unit value index (2015 = 100),Private Sector & Trade: Trade price indices,0.056
-NE.TRD.GNFS.ZS,5798,193,1990,2023,0.785849823800488,Trade (% of GDP),Economic Policy & Debt: National accounts: Shares of GDP & other,0.182
-NE.IMP.GNFS.CN,5798,193,1990,2023,0.785849823800488,Imports of goods and services (current LCU),Economic Policy & Debt: National accounts: Local currency at current prices: Expenditure on GDP,0.182
+NE.TRD.GNFS.ZS,5798,193,1990,2023,0.785849823800488,Trade (% of GDP),Economic Policy & Debt: National accounts: Shares of GDP & other,0.183
+NE.IMP.GNFS.CN,5798,193,1990,2023,0.785849823800488,Imports of goods and services (current LCU),Economic Policy & Debt: National accounts: Local currency at current prices: Expenditure on GDP,0.183
 EG.ELC.RNEW.ZS,5797,209,1990,2021,0.7857142857142857,Renewable electricity output (% of total electricity output),Environment: Energy production & use,0.069
 NE.IMP.GNFS.CD,5795,193,1990,2023,0.7854432095418813,Imports of goods and services (current US$),Economic Policy & Debt: National accounts: US$ at current prices: Expenditure on GDP,0.183
 NE.RSB.GNFS.CD,5795,193,1990,2023,0.7854432095418813,External balance on goods and services (current US$),Economic Policy & Debt: National accounts: US$ at current prices: Expenditure on GDP,0.183
 NE.EXP.GNFS.CD,5795,193,1990,2023,0.7854432095418813,Exports of goods and services (current US$),Economic Policy & Debt: National accounts: US$ at current prices: Expenditure on GDP,0.183
 NY.GDP.FCST.KN,5792,199,1990,2023,0.7850365952832746,Gross Value Added (GVA) at basic prices (constant LCU),Economic Policy & Debt: National accounts: Local currency at constant prices: Aggregate indicators,0.154
-NV.SRV.TOTL.KD,5780,202,1990,2023,0.783410138248848,"Services, value added (constant 2015 US$)",Economic Policy & Debt: National accounts: US$ at constant 2015 prices: Value added,0.147
-SL.GDP.PCAP.EM.KD,5780,177,1991,2023,0.783410138248848,GDP per person employed (constant 2021 PPP $),Social Protection & Labor: Economic activity,0.187
+NV.SRV.TOTL.KD,5780,202,1990,2023,0.783410138248848,"Services, value added (constant 2015 US$)",Economic Policy & Debt: National accounts: US$ at constant 2015 prices: Value added,0.148
+SL.GDP.PCAP.EM.KD,5780,177,1991,2023,0.783410138248848,GDP per person employed (constant 2021 PPP $),Social Protection & Labor: Economic activity,0.188
 SE.PRM.ENRL,5775,209,1990,2023,0.7827324478178368,"Primary education, pupils",Education: Participation,0.19
 NY.ADJ.DFOR.CD,5742,186,1990,2021,0.7782596909731635,"Adjusted savings, net forest depletion (current US$)",Economic Policy & Debt: National accounts: Adjusted savings & income,0.156
 TM.UVI.MRCH.XD.WD,5741,208,1990,2023,0.7781241528869612,Import unit value index (2015 = 100),Private Sector & Trade: Trade price indices,0.056
-FI.RES.TOTL.CD,5741,179,1990,2023,0.7781241528869612,"Total reserves, including gold (current US$)",Economic Policy & Debt: Balance of payments: Reserves & other items,0.2
-FI.RES.XGLD.CD,5741,179,1990,2023,0.7781241528869612,"Total reserves, excluding gold (current US$)",Economic Policy & Debt: Balance of payments: Reserves & other items,0.2
+FI.RES.TOTL.CD,5741,179,1990,2023,0.7781241528869612,"Total reserves, including gold (current US$)",Economic Policy & Debt: Balance of payments: Reserves & other items,0.201
+FI.RES.XGLD.CD,5741,179,1990,2023,0.7781241528869612,"Total reserves, excluding gold (current US$)",Economic Policy & Debt: Balance of payments: Reserves & other items,0.201
 NY.GDP.FCST.KD,5734,202,1990,2023,0.7771753862835457,Gross Value Added (GVA) at basic prices (constant 2015 US$),Economic Policy & Debt: National accounts: US$ at constant 2015 prices: Aggregate indicators,0.161
-NV.SRV.TOTL.KD.ZG,5711,199,1990,2023,0.7740580103008946,"Services, value added (annual % growth)",Economic Policy & Debt: National accounts: Growth rates,0.152
+NV.SRV.TOTL.KD.ZG,5711,199,1990,2023,0.7740580103008946,"Services, value added (annual % growth)",Economic Policy & Debt: National accounts: Growth rates,0.153
 BM.GSR.MRCH.CD,5686,200,1990,2023,0.7706695581458389,"Goods imports (current US$, BoP)","Economic Policy & Debt: Balance of payments: Current account: Goods, services & income",0.181
 BX.GSR.GNFS.CD,5686,200,1990,2023,0.7706695581458389,"Exports of goods and services (current US$, BoP)","Economic Policy & Debt: Balance of payments: Current account: Goods, services & income",0.181
 BN.CAB.XOKA.CD,5686,200,1990,2023,0.7706695581458389,"Current account balance (current US$, BoP)",Economic Policy & Debt: Balance of payments: Current account: Balances,0.181
@@ -375,9 +375,9 @@ TM.VAL.SERV.CD.WT,5685,200,1990,2023,0.7705340200596368,Commercial service impor
 BM.GSR.NFSV.CD,5685,200,1990,2023,0.7705340200596368,"Service imports (current US$, BoP)","Economic Policy & Debt: Balance of payments: Current account: Goods, services & income",0.181
 BM.GSR.FCTY.CD,5684,200,1990,2023,0.7703984819734345,"Primary income payments (BoP, current US$)","Economic Policy & Debt: Balance of payments: Current account: Goods, services & income",0.181
 BM.GSR.TOTL.CD,5682,200,1990,2023,0.7701274058010301,"Imports of goods, services and primary income (current US$, BoP)","Economic Policy & Debt: Balance of payments: Current account: Goods, services & income",0.181
-BN.KAC.EOMS.CD,5679,200,1990,2023,0.7697207915424235,"Net errors and omissions (current US$, BoP)",Economic Policy & Debt: Balance of payments: Capital & financial account,0.182
-BN.CAB.XOKA.GD.ZS,5676,200,1990,2023,0.7693141772838168,Current account balance (% of GDP),Economic Policy & Debt: Balance of payments: Current account: Balances,0.182
-BG.GSR.NFSV.GD.ZS,5674,200,1990,2023,0.7690431011114123,Trade in services (% of GDP),"Economic Policy & Debt: Balance of payments: Current account: Goods, services & income",0.182
+BN.KAC.EOMS.CD,5679,200,1990,2023,0.7697207915424235,"Net errors and omissions (current US$, BoP)",Economic Policy & Debt: Balance of payments: Capital & financial account,0.181
+BN.CAB.XOKA.GD.ZS,5676,200,1990,2023,0.7693141772838168,Current account balance (% of GDP),Economic Policy & Debt: Balance of payments: Current account: Balances,0.181
+BG.GSR.NFSV.GD.ZS,5674,200,1990,2023,0.7690431011114123,Trade in services (% of GDP),"Economic Policy & Debt: Balance of payments: Current account: Goods, services & income",0.181
 BN.FIN.TOTL.CD,5657,199,1990,2023,0.7667389536459746,"Net financial account (BoP, current US$)",Economic Policy & Debt: Balance of payments: Capital & financial account,0.186
 TX.VAL.MRCH.R2.ZS,5649,204,1990,2023,0.7656546489563567,Merchandise exports to low- and middle-income economies in Europe & Central Asia (% of total merchandise exports),Private Sector & Trade: Exports,0.152
 BX.GSR.TOTL.CD,5647,200,1990,2023,0.7653835727839523,"Exports of goods, services and primary income (current US$, BoP)","Economic Policy & Debt: Balance of payments: Current account: Goods, services & income",0.182
@@ -409,38 +409,38 @@ BX.GSR.CMCP.ZS,5574,197,1990,2023,0.75548929249119,"Communications, computer, et
 BM.GSR.TRVL.ZS,5568,198,1990,2023,0.7546760639739767,"Travel services (% of service imports, BoP)","Economic Policy & Debt: Balance of payments: Current account: Goods, services & income",0.196
 TM.VAL.TRVL.ZS.WT,5568,198,1990,2023,0.7546760639739767,Travel services (% of commercial service imports),Private Sector & Trade: Imports,0.196
 BX.TRF.CURR.CD,5565,200,1990,2023,0.75426944971537,"Secondary income receipts (BoP, current US$)",Economic Policy & Debt: Balance of payments: Current account: Transfers,0.199
-NE.CON.PRVT.CN.AD,5556,188,1990,2023,0.75304960693955,"Households and NPISHs final consumption expenditure, linked series (current LCU)",Economic Policy & Debt: National accounts: Local currency at current prices: Expenditure on GDP,0.208
+NE.CON.PRVT.CN.AD,5556,188,1990,2023,0.75304960693955,"Households and NPISHs final consumption expenditure, linked series (current LCU)",Economic Policy & Debt: National accounts: Local currency at current prices: Expenditure on GDP,0.209
 NE.CON.GOVT.CN,5550,187,1990,2023,0.7522363784223367,General government final consumption expenditure (current LCU),Economic Policy & Debt: National accounts: Local currency at current prices: Expenditure on GDP,0.215
 NE.CON.GOVT.ZS,5550,187,1990,2023,0.7522363784223367,General government final consumption expenditure (% of GDP),Economic Policy & Debt: National accounts: Shares of GDP & other,0.215
 NE.CON.GOVT.CD,5547,187,1990,2023,0.75182976416373,General government final consumption expenditure (current US$),Economic Policy & Debt: National accounts: US$ at current prices: Expenditure on GDP,0.215
 BN.KLT.DINV.CD,5539,199,1990,2023,0.7507454594741122,"Foreign direct investment, net (current US$, BoP)",Economic Policy & Debt: Balance of payments: Capital & financial account,0.191
-BX.GSR.TRVL.ZS,5528,198,1990,2023,0.7492545405258878,"Travel services (% of service exports, BoP)","Economic Policy & Debt: Balance of payments: Current account: Goods, services & income",0.202
-TX.VAL.TRVL.ZS.WT,5528,198,1990,2023,0.7492545405258878,Travel services (% of commercial service exports),Private Sector & Trade: Exports,0.202
+BX.GSR.TRVL.ZS,5528,198,1990,2023,0.7492545405258878,"Travel services (% of service exports, BoP)","Economic Policy & Debt: Balance of payments: Current account: Goods, services & income",0.201
+TX.VAL.TRVL.ZS.WT,5528,198,1990,2023,0.7492545405258878,Travel services (% of commercial service exports),Private Sector & Trade: Exports,0.201
 NE.DAB.TOTL.CN,5527,185,1990,2023,0.7491190024396855,Gross national expenditure (current LCU),Economic Policy & Debt: National accounts: Local currency at current prices: Expenditure on GDP,0.219
 NE.DAB.TOTL.ZS,5527,185,1990,2023,0.7491190024396855,Gross national expenditure (% of GDP),Economic Policy & Debt: National accounts: Shares of GDP & other,0.219
 NE.DAB.TOTL.CD,5524,185,1990,2023,0.7487123881810789,Gross national expenditure (current US$),Economic Policy & Debt: National accounts: US$ at current prices: Expenditure on GDP,0.219
-TX.VAL.TRAN.ZS.WT,5523,198,1990,2023,0.7485768500948766,Transport services (% of commercial service exports),Private Sector & Trade: Exports,0.204
-BX.GSR.TRAN.ZS,5523,198,1990,2023,0.7485768500948766,"Transport services (% of service exports, BoP)","Economic Policy & Debt: Balance of payments: Current account: Goods, services & income",0.204
+TX.VAL.TRAN.ZS.WT,5523,198,1990,2023,0.7485768500948766,Transport services (% of commercial service exports),Private Sector & Trade: Exports,0.203
+BX.GSR.TRAN.ZS,5523,198,1990,2023,0.7485768500948766,"Transport services (% of service exports, BoP)","Economic Policy & Debt: Balance of payments: Current account: Goods, services & income",0.203
 NY.GDP.DISC.CN,5521,185,1990,2023,0.7483057739224722,Discrepancy in expenditure estimate of GDP (current LCU),Economic Policy & Debt: National accounts: Local currency at current prices: Expenditure on GDP,0.219
 IP.JRN.ARTC.SC,5516,197,1996,2023,0.7476280834914611,Scientific and technical journal articles,Infrastructure: Technology,0.092
 NY.ADJ.DPEM.CD,5502,179,1990,2021,0.74573055028463,"Adjusted savings, particulate emission damage (current US$)",Economic Policy & Debt: National accounts: Adjusted savings & income,0.19
 SE.PRM.ENRR,5495,208,1990,2023,0.7447817836812144,"School enrollment, primary (% gross)",Education: Participation,0.215
-NV.IND.MANF.KN,5494,192,1990,2023,0.7446462455950122,"Manufacturing, value added (constant LCU)",Economic Policy & Debt: National accounts: Local currency at constant prices: Value added,0.19
+NV.IND.MANF.KN,5494,192,1990,2023,0.7446462455950122,"Manufacturing, value added (constant LCU)",Economic Policy & Debt: National accounts: Local currency at constant prices: Value added,0.189
 BX.TRF.PWKR.CD.DT,5471,197,1990,2023,0.7415288696123611,"Personal remittances, received (current US$)",Economic Policy & Debt: Balance of payments: Current account: Transfers,0.203
 BX.TRF.PWKR.DT.GD.ZS,5456,197,1990,2023,0.7394957983193278,"Personal remittances, received (% of GDP)",Economic Policy & Debt: Balance of payments: Current account: Transfers,0.205
 TM.VAL.INSF.ZS.WT,5454,198,1990,2023,0.7392247221469233,Insurance and financial services (% of commercial service imports),Private Sector & Trade: Imports,0.204
 BM.GSR.INSF.ZS,5454,198,1990,2023,0.7392247221469233,"Insurance and financial services (% of service imports, BoP)","Economic Policy & Debt: Balance of payments: Current account: Goods, services & income",0.204
-NY.ADJ.DFOR.GN.ZS,5425,185,1990,2021,0.7352941176470589,"Adjusted savings, net forest depletion (% of GNI)",Economic Policy & Debt: National accounts: Adjusted savings & income,0.186
+NY.ADJ.DFOR.GN.ZS,5425,185,1990,2021,0.7352941176470589,"Adjusted savings, net forest depletion (% of GNI)",Economic Policy & Debt: National accounts: Adjusted savings & income,0.187
 BM.TRF.PWKR.CD.DT,5410,199,1990,2023,0.7332610463540254,"Personal remittances, paid (current US$)",Economic Policy & Debt: Balance of payments: Current account: Transfers,0.209
 NV.IND.MANF.KD,5396,193,1990,2023,0.7313635131471944,"Manufacturing, value added (constant 2015 US$)",Economic Policy & Debt: National accounts: US$ at constant 2015 prices: Value added,0.199
-NV.IND.MANF.KD.ZG,5395,191,1990,2023,0.7312279750609921,"Manufacturing, value added (annual % growth)",Economic Policy & Debt: National accounts: Growth rates,0.199
+NV.IND.MANF.KD.ZG,5395,191,1990,2023,0.7312279750609921,"Manufacturing, value added (annual % growth)",Economic Policy & Debt: National accounts: Growth rates,0.198
 NY.ADJ.DRES.GN.ZS,5376,184,1990,2021,0.7286527514231499,"Adjusted savings, natural resources depletion (% of GNI)",Economic Policy & Debt: National accounts: Adjusted savings & income,0.194
-NE.GDI.FTOT.ZS,5373,181,1990,2023,0.7282461371645432,Gross fixed capital formation (% of GDP),Economic Policy & Debt: National accounts: Shares of GDP & other,0.239
-NE.GDI.FTOT.CN,5373,181,1990,2023,0.7282461371645432,Gross fixed capital formation (current LCU),Economic Policy & Debt: National accounts: Local currency at current prices: Expenditure on GDP,0.239
+NE.GDI.FTOT.ZS,5373,181,1990,2023,0.7282461371645432,Gross fixed capital formation (% of GDP),Economic Policy & Debt: National accounts: Shares of GDP & other,0.24
+NE.GDI.FTOT.CN,5373,181,1990,2023,0.7282461371645432,Gross fixed capital formation (current LCU),Economic Policy & Debt: National accounts: Local currency at current prices: Expenditure on GDP,0.24
 NY.ADJ.NNTY.CD,5371,184,1990,2021,0.7279750609921388,Adjusted net national income (current US$),Economic Policy & Debt: National accounts: Adjusted savings & income,0.194
 NY.ADJ.NNTY.PC.CD,5371,184,1990,2021,0.7279750609921388,Adjusted net national income per capita (current US$),Economic Policy & Debt: National accounts: Adjusted savings & income,0.194
 NE.GDI.FTOT.CD,5370,181,1990,2023,0.7278395229059366,Gross fixed capital formation (current US$),Economic Policy & Debt: National accounts: US$ at current prices: Expenditure on GDP,0.24
-BM.TRF.PRVT.CD,5363,200,1990,2023,0.726890756302521,"Secondary income, other sectors, payments (BoP, current US$)",Economic Policy & Debt: Balance of payments: Current account: Transfers,0.208
+BM.TRF.PRVT.CD,5363,200,1990,2023,0.726890756302521,"Secondary income, other sectors, payments (BoP, current US$)",Economic Policy & Debt: Balance of payments: Current account: Transfers,0.207
 SE.PRM.ENRR.FE,5358,208,1990,2023,0.7262130658715099,"School enrollment, primary, female (% gross)",Education: Participation,0.222
 NY.TAX.NIND.KN,5356,191,1990,2023,0.7259419896991054,Taxes less subsidies on products (constant LCU),Economic Policy & Debt: National accounts: Local currency at constant prices: Aggregate indicators,0.202
 SE.PRM.ENRR.MA,5353,208,1990,2023,0.7255353754404987,"School enrollment, primary, male (% gross)",Education: Participation,0.222
@@ -455,9 +455,9 @@ ER.H2O.FWST.ZS,5266,178,1990,2022,0.7137435619409054,Level of water stress: fres
 NE.GDI.STKB.CD,5264,185,1990,2023,0.713472485768501,Changes in inventories (current US$),Economic Policy & Debt: National accounts: US$ at current prices: Expenditure on GDP,0.252
 SM.POP.RHCR.EA,5264,184,1990,2023,0.713472485768501,Refugees under the mandate of the UNHCR by country or territory of asylum,Social Protection & Labor: Migration,0.256
 EN.GHG.FGAS.IP.MT.CE.AR5,5236,154,1990,2023,0.7096774193548387,Fluorinated greenhouse gases (F-gases) emissions from Industrial Processes (Mt CO2e),Environment: Emissions,0.29
-ER.H2O.FWTL.ZS,5236,177,1990,2022,0.7096774193548387,"Annual freshwater withdrawals, total (% of internal resources)",Environment: Freshwater,0.213
+ER.H2O.FWTL.ZS,5236,177,1990,2022,0.7096774193548387,"Annual freshwater withdrawals, total (% of internal resources)",Environment: Freshwater,0.214
 NV.SRV.EMPL.KD,5235,180,1991,2023,0.7095418812686365,"Services, value added per worker (constant 2015 US$)",Economic Policy & Debt: National accounts: US$ at constant 2015 prices: Value added,0.217
-IS.AIR.PSGR,5233,185,1990,2023,0.7092708050962321,"Air transport, passengers carried",Infrastructure: Transportation,0.3
+IS.AIR.PSGR,5233,185,1990,2023,0.7092708050962321,"Air transport, passengers carried",Infrastructure: Transportation,0.299
 IS.AIR.DPRT,5230,185,1990,2023,0.7088641908376254,"Air transport, registered carrier departures worldwide",Infrastructure: Transportation,0.3
 ER.H2O.FWAG.ZS,5205,180,1990,2022,0.7054757386825699,"Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)",Environment: Freshwater,0.208
 EN.URB.LCTY.UR.ZS,5202,153,1990,2023,0.7050691244239631,Population in the largest city (% of urban population),Environment: Density & urbanization,0.295
@@ -478,7 +478,7 @@ TM.VAL.FOOD.ZS.UN,5141,195,1990,2023,0.6968013011656276,Food imports (% of merch
 TM.VAL.MMTL.ZS.UN,5138,195,1990,2023,0.6963946869070209,Ores and metals imports (% of merchandise imports),Private Sector & Trade: Imports,0.217
 TX.VAL.FOOD.ZS.UN,5135,194,1990,2023,0.6959880726484142,Food exports (% of merchandise exports),Private Sector & Trade: Exports,0.22
 TM.VAL.AGRI.ZS.UN,5133,195,1990,2023,0.6957169964760097,Agricultural raw materials imports (% of merchandise imports),Private Sector & Trade: Imports,0.218
-TM.VAL.FUEL.ZS.UN,5131,195,1990,2023,0.6954459203036053,Fuel imports (% of merchandise imports),Private Sector & Trade: Imports,0.218
+TM.VAL.FUEL.ZS.UN,5131,195,1990,2023,0.6954459203036053,Fuel imports (% of merchandise imports),Private Sector & Trade: Imports,0.219
 TX.VAL.MANF.ZS.UN,5129,194,1990,2023,0.6951748441312009,Manufactures exports (% of merchandise exports),Private Sector & Trade: Exports,0.221
 DC.DAC.TOTL.CD,5122,180,1990,2023,0.6942260775277853,"Net bilateral aid flows from DAC donors, Total (current US$)",Economic Policy & Debt: Official development assistance,0.332
 FM.AST.CGOV.ZG.M3,5121,165,1990,2023,0.694090539441583,Claims on central government (annual growth as % of broad money),Financial Sector: Assets,0.279
@@ -489,7 +489,7 @@ TX.VAL.AGRI.ZS.UN,5105,193,1990,2023,0.6919219300623475,Agricultural raw materia
 BM.KLT.DINV.WD.GD.ZS,5104,191,1990,2023,0.6917863919761453,"Foreign direct investment, net outflows (% of GDP)",Economic Policy & Debt: Balance of payments: Capital & financial account,0.254
 NE.CON.TOTL.KN,5102,179,1990,2023,0.6915153158037408,Final consumption expenditure (constant LCU),Economic Policy & Debt: National accounts: Local currency at constant prices: Expenditure on GDP,0.26
 DT.ODA.ALLD.CD,5102,180,1990,2023,0.6915153158037408,Net official development assistance and official aid received (current US$),Economic Policy & Debt: Official development assistance,0.337
-BX.GRT.EXTA.CD.WD,5099,180,1990,2023,0.6911087015451342,"Grants, excluding technical cooperation (BoP, current US$)",Economic Policy & Debt: Balance of payments: Reserves & other items,0.337
+BX.GRT.EXTA.CD.WD,5099,180,1990,2023,0.6911087015451342,"Grants, excluding technical cooperation (BoP, current US$)",Economic Policy & Debt: Balance of payments: Reserves & other items,0.338
 GOV_WGI_RL_SC,5089,207,1996,2023,0.6897533206831119,Rule of Law - Governance score (0-100),Policy & institutions: Rule of Law,0.103
 GOV_WGI_RL_EST,5089,207,1996,2023,0.6897533206831119,Rule of Law - Governance estimate (approx. -2.5 to +2.5),Policy & institutions: Rule of Law,0.103
 BX.GRT.TECH.CD.WD,5088,180,1990,2023,0.6896177825969098,"Technical cooperation grants (BoP, current US$)",Economic Policy & Debt: Balance of payments: Reserves & other items,0.338
@@ -505,15 +505,15 @@ NE.IMP.GNFS.KD.ZG,5074,178,1990,2023,0.6877202493900786,Imports of goods and ser
 NE.EXP.GNFS.KD.ZG,5074,178,1990,2023,0.6877202493900786,Exports of goods and services (annual % growth),Economic Policy & Debt: National accounts: Growth rates,0.263
 NE.CON.PRVT.KN,5064,180,1990,2023,0.6863648685280563,Households and NPISHs final consumption expenditure (constant LCU),Economic Policy & Debt: National accounts: Local currency at constant prices: Expenditure on GDP,0.26
 EG.USE.ELEC.KH.PC,5056,150,1990,2023,0.6852805638384386,Electric power consumption (kWh per capita),Environment: Energy production & use,0.311
-GOV_WGI_PV_EST,5048,207,1996,2023,0.6841962591488209,Political Stability - Governance estimate (approx. -2.5 to +2.5),Policy & institutions: Political Stability,0.107
-GOV_WGI_PV_SC,5048,207,1996,2023,0.6841962591488209,Political Stability - Governance score (0-100),Policy & institutions: Political Stability,0.107
+GOV_WGI_PV_EST,5048,207,1996,2023,0.6841962591488209,Political Stability - Governance estimate (approx. -2.5 to +2.5),Policy & institutions: Political Stability,0.108
+GOV_WGI_PV_SC,5048,207,1996,2023,0.6841962591488209,Political Stability - Governance score (0-100),Policy & institutions: Political Stability,0.108
 NE.CON.PRVT.PP.CD,5045,187,1990,2023,0.6837896448902141,"Households and NPISHs Final consumption expenditure, PPP (current international $)",Economic Policy & Debt: Purchasing power parity,0.262
 NE.CON.PCAP.PP.CD,5045,187,1990,2023,0.6837896448902141,"Households and NPISHs Final consumption expenditure per capita, PPP (current international $)",Economic Policy & Debt: Purchasing power parity,0.262
 MS.MIL.XPND.CD,5039,167,1990,2023,0.6829764163730008,Military expenditure (current USD),Public Sector: Defense & arms trade,0.294
 MS.MIL.XPND.GD.ZS,5032,166,1990,2023,0.6820276497695853,Military expenditure (% of GDP),Public Sector: Defense & arms trade,0.297
 MS.MIL.TOTL.TF.ZS,5025,172,1990,2020,0.6810788831661697,Armed forces personnel (% of total labor force),Public Sector: Defense & arms trade,0.281
 IS.AIR.GOOD.MT.K1,5016,182,1990,2023,0.6798590403903497,"Air transport, freight (million ton-km)",Infrastructure: Transportation,0.322
-EG.USE.COMM.CL.ZS,5016,150,1990,2023,0.6798590403903497,Alternative and nuclear energy (% of total energy use),Environment: Energy production & use,0.314
+EG.USE.COMM.CL.ZS,5016,150,1990,2023,0.6798590403903497,Alternative and nuclear energy (% of total energy use),Environment: Energy production & use,0.313
 NE.CON.TOTL.KD.ZG,5014,176,1990,2023,0.6795879642179452,Final consumption expenditure (annual % growth),Economic Policy & Debt: National accounts: Growth rates,0.269
 FS.AST.PRVT.GD.ZS,5011,186,1990,2023,0.6791813499593385,Domestic credit to private sector (% of GDP),Financial Sector: Assets,0.254
 SH.H2O.BASW.ZS,5007,214,2000,2023,0.6786391976145297,People using at least basic drinking water services (% of population),Health: Disease prevention,0.036
@@ -536,28 +536,28 @@ DT.ODA.ODAT.PC.ZS,4955,170,1990,2023,0.6715912171320141,Net ODA received per cap
 DT.ODA.ODAT.KD,4955,170,1990,2023,0.6715912171320141,Net official development assistance received (constant 2023 US$),Economic Policy & Debt: Official development assistance,0.348
 DT.ODA.ODAT.CD,4955,170,1990,2023,0.6715912171320141,Net official development assistance received (current US$),Economic Policy & Debt: Official development assistance,0.348
 EG.GDP.PUSE.KO.PP,4949,175,1990,2023,0.6707779886148008,GDP per unit of energy use (PPP $ per kg of oil equivalent),Environment: Energy production & use,0.317
-SH.TBS.INCD,4949,208,2000,2023,0.6707779886148008,"Incidence of tuberculosis (per 100,000 people)",Health: Risk factors,0.05
-EG.USE.CRNW.ZS,4943,149,1990,2023,0.6699647600975874,Combustible renewables and waste (% of total energy),Environment: Energy production & use,0.325
+SH.TBS.INCD,4949,208,2000,2023,0.6707779886148008,"Incidence of tuberculosis (per 100,000 people)",Health: Risk factors,0.051
+EG.USE.CRNW.ZS,4943,149,1990,2023,0.6699647600975874,Combustible renewables and waste (% of total energy),Environment: Energy production & use,0.324
 NE.CON.PRVT.PC.KD,4938,180,1990,2023,0.6692870696665764,Households and NPISHs final consumption expenditure per capita (constant 2015 US$),Economic Policy & Debt: National accounts: US$ at constant 2015 prices: Expenditure on GDP,0.273
 TX.VAL.FUEL.ZS.UN,4925,193,1990,2023,0.6675250745459474,Fuel exports (% of merchandise exports),Private Sector & Trade: Exports,0.252
 DC.DAC.JPNL.CD,4915,174,1990,2023,0.6661696936839252,"Net bilateral aid flows from DAC donors, Japan (current US$)",Economic Policy & Debt: Official development assistance,0.348
 SE.ENR.PRIM.FM.ZS,4913,204,1990,2022,0.6658986175115207,"School enrollment, primary (gross), gender parity index (GPI)",Education: Participation,0.267
-EG.USE.COMM.GD.PP.KD,4912,171,1990,2023,0.6657630794253185,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",Environment: Energy production & use,0.323
-EG.GDP.PUSE.KO.PP.KD,4911,171,1990,2023,0.6656275413391163,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),Environment: Energy production & use,0.323
+EG.USE.COMM.GD.PP.KD,4912,171,1990,2023,0.6657630794253185,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",Environment: Energy production & use,0.322
+EG.GDP.PUSE.KO.PP.KD,4911,171,1990,2023,0.6656275413391163,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),Environment: Energy production & use,0.322
 NE.CON.PRVT.KD,4904,179,1990,2023,0.6646787747357007,Households and NPISHs final consumption expenditure (constant 2015 US$),Economic Policy & Debt: National accounts: US$ at constant 2015 prices: Expenditure on GDP,0.277
 NE.CON.GOVT.KD.ZG,4899,175,1990,2023,0.6640010843046896,General government final consumption expenditure (annual % growth),Economic Policy & Debt: National accounts: Growth rates,0.286
 SG.GEN.PARL.ZS,4892,193,1997,2023,0.663052317701274,Proportion of seats held by women in national parliaments (%),Gender: Public life & decision making,0.153
 SH.STA.ODFC.ZS,4884,214,2000,2023,0.6619680130116563,People practicing open defecation (% of population),Health: Risk factors,0.057
 NE.CON.PRVT.PP.KD,4877,177,1990,2023,0.6610192464082407,"Households and NPISHs Final consumption expenditure, PPP (constant 2021 international $)",Economic Policy & Debt: Purchasing power parity,0.285
 NE.CON.PCAP.PP.KD,4877,177,1990,2023,0.6610192464082407,"Households and NPISHs Final consumption expenditure per capita, PPP (constant 2021 international $)",Economic Policy & Debt: Purchasing power parity,0.285
-NE.GDI.TOTL.KN,4863,174,1990,2023,0.6591217132014096,Gross capital formation (constant LCU),Economic Policy & Debt: National accounts: Local currency at constant prices: Expenditure on GDP,0.293
+NE.GDI.TOTL.KN,4863,174,1990,2023,0.6591217132014096,Gross capital formation (constant LCU),Economic Policy & Debt: National accounts: Local currency at constant prices: Expenditure on GDP,0.294
 DC.DAC.CECL.CD,4860,177,1990,2023,0.6587150989428029,"Net bilateral aid flows from DAC donors, European Union institutions (current US$)",Economic Policy & Debt: Official development assistance,0.352
 SE.SEC.ENRL,4858,208,1990,2023,0.6584440227703985,"Secondary education, pupils",Education: Participation,0.3
 SH.DYN.AIDS.ZS,4849,144,1990,2023,0.6572241799945785,"Prevalence of HIV, total (% of population ages 15-49)",Health: Risk factors,0.342
 NE.DAB.TOTL.KN,4846,174,1990,2023,0.6568175657359718,Gross national expenditure (constant LCU),Economic Policy & Debt: National accounts: Local currency at constant prices: Expenditure on GDP,0.295
 NE.CON.PRVT.PC.KD.ZG,4844,171,1990,2023,0.6565464895635673,Households final consumption expenditure per capita (annual % growth),Economic Policy & Debt: National accounts: Growth rates,0.284
 SE.COM.DURS,4836,199,1990,2023,0.6554621848739496,"Compulsory education, duration (years)",Education: Outcomes,0.141
-NE.GDI.FTOT.KN,4833,170,1990,2023,0.6550555706153429,Gross fixed capital formation (constant LCU),Economic Policy & Debt: National accounts: Local currency at constant prices: Expenditure on GDP,0.3
+NE.GDI.FTOT.KN,4833,170,1990,2023,0.6550555706153429,Gross fixed capital formation (constant LCU),Economic Policy & Debt: National accounts: Local currency at constant prices: Expenditure on GDP,0.301
 NY.GNS.ICTR.ZS,4830,180,1990,2023,0.6546489563567363,Gross savings (% of GDP),Economic Policy & Debt: National accounts: Shares of GDP & other,0.295
 NY.GNS.ICTR.GN.ZS,4830,180,1990,2023,0.6546489563567363,Gross savings (% of GNI),Economic Policy & Debt: National accounts: Shares of GDP & other,0.295
 NY.GNS.ICTR.CD,4830,180,1990,2023,0.6546489563567363,Gross savings (current US$),Economic Policy & Debt: National accounts: US$ at current prices: Aggregate indicators,0.295
@@ -572,12 +572,12 @@ SE.PRM.TCHR,4775,206,1990,2023,0.647194361615614,"Primary education, teachers",E
 NE.GDI.TOTL.KD.ZG,4773,172,1990,2023,0.6469232854432095,Gross capital formation (annual % growth),Economic Policy & Debt: National accounts: Growth rates,0.304
 DT.ODA.ODAT.GN.ZS,4772,162,1990,2023,0.6467877473570073,Net ODA received (% of GNI),Economic Policy & Debt: Official development assistance,0.36
 DC.DAC.DEUL.CD,4757,176,1990,2023,0.644754676063974,"Net bilateral aid flows from DAC donors, Germany (current US$)",Economic Policy & Debt: Official development assistance,0.372
-SH.TBS.DTEC.ZS,4743,208,2000,2023,0.6428571428571429,"Tuberculosis case detection rate (%, all forms)",Health: Disease prevention,0.09
-NE.GDI.FTOT.KD.ZG,4742,167,1990,2023,0.6427216047709406,Gross fixed capital formation (annual % growth),Economic Policy & Debt: National accounts: Growth rates,0.311
+SH.TBS.DTEC.ZS,4743,208,2000,2023,0.6428571428571429,"Tuberculosis case detection rate (%, all forms)",Health: Disease prevention,0.091
+NE.GDI.FTOT.KD.ZG,4742,167,1990,2023,0.6427216047709406,Gross fixed capital formation (annual % growth),Economic Policy & Debt: National accounts: Growth rates,0.312
 SE.PRM.ENRL.TC.ZS,4726,206,1990,2023,0.6405529953917051,"Pupil-teacher ratio, primary",Education: Inputs,0.323
 SH.HIV.INCD.TL.P3,4716,141,1990,2023,0.6391976145296828,"Incidence of HIV, all (per 1,000 uninfected population)",Health: Risk factors,0.36
 SH.HIV.INCD.TL,4716,141,1990,2023,0.6391976145296828,Adults (ages 15+) and children (ages 0-14) newly infected with HIV,Health: Risk factors,0.36
-NE.GDI.TOTL.KD,4714,177,1990,2023,0.6389265383572784,Gross capital formation (constant 2015 US$),Economic Policy & Debt: National accounts: US$ at constant 2015 prices: Expenditure on GDP,0.309
+NE.GDI.TOTL.KD,4714,177,1990,2023,0.6389265383572784,Gross capital formation (constant 2015 US$),Economic Policy & Debt: National accounts: US$ at constant 2015 prices: Expenditure on GDP,0.31
 DC.DAC.FRAL.CD,4713,175,1990,2023,0.6387910002710762,"Net bilateral aid flows from DAC donors, France (current US$)",Economic Policy & Debt: Official development assistance,0.371
 NE.DAB.TOTL.KD,4709,176,1990,2023,0.6382488479262672,Gross national expenditure (constant 2015 US$),Economic Policy & Debt: National accounts: US$ at constant 2015 prices: Expenditure on GDP,0.31
 SH.HIV.1524.MA.ZS,4691,138,1990,2023,0.6358091623746273,"Prevalence of HIV, male (% ages 15-24)",Health: Risk factors,0.364
@@ -598,20 +598,20 @@ EG.CFT.ACCS.RU.ZS,4608,192,2000,2023,0.6245595012198428,"Access to clean fuels a
 EG.CFT.ACCS.ZS,4608,192,2000,2023,0.6245595012198428,Access to clean fuels and technologies for cooking  (% of population),Environment: Energy production & use,0.115
 SH.ANM.NPRG.ZS,4608,192,2000,2023,0.6245595012198428,Prevalence of anemia among non-pregnant women (% of women ages 15-49),Health: Nutrition,0.115
 SE.SEC.ENRR,4594,206,1990,2023,0.6226619680130117,"School enrollment, secondary (% gross)",Education: Participation,0.324
-SE.PRM.ENRL.FE.ZS,4582,209,1990,2019,0.621035510978585,"Primary education, pupils (% female)",Education: Participation,0.34
+SE.PRM.ENRL.FE.ZS,4582,209,1990,2019,0.621035510978585,"Primary education, pupils (% female)",Education: Participation,0.339
 NY.GNP.PCAP.KN,4579,175,1990,2023,0.6206288967199783,GNI per capita (constant LCU),Economic Policy & Debt: National accounts: Local currency at constant prices: Aggregate indicators,0.31
 SH.HIV.INCD.YG,4558,135,1990,2023,0.6177825969097316,Young people (ages 15-24) newly infected with HIV,Health: Risk factors,0.382
 SH.HIV.INCD.YG.P3,4558,135,1990,2023,0.6177825969097316,"Incidence of HIV, ages 15-24 (per 1,000 uninfected population ages 15-24)",Health: Risk factors,0.382
 NY.GNP.MKTP.KN,4553,175,1990,2023,0.6171049064787205,GNI (constant LCU),Economic Policy & Debt: National accounts: Local currency at constant prices: Aggregate indicators,0.313
 ST.INT.TVLR.CD,4549,195,1995,2020,0.6165627541339116,"International tourism, receipts for travel items (current US$)",Private Sector & Trade: Travel & tourism,0.215
-DT.NFL.UNDP.CD,4549,176,1990,2022,0.6165627541339116,"Net official flows from UN agencies, UNDP (current US$)",Economic Policy & Debt: Official development assistance,0.381
+DT.NFL.UNDP.CD,4549,176,1990,2022,0.6165627541339116,"Net official flows from UN agencies, UNDP (current US$)",Economic Policy & Debt: Official development assistance,0.382
 MS.MIL.XPND.ZS,4544,164,1990,2023,0.6158850637029005,Military expenditure (% of general government expenditure),Public Sector: Defense & arms trade,0.309
-SH.XPD.PVTD.CH.ZS,4540,193,2000,2023,0.6153429113580916,Domestic private health expenditure (% of current health expenditure),Health: Health systems,0.129
-SH.XPD.OOPC.CH.ZS,4540,193,2000,2023,0.6153429113580916,Out-of-pocket expenditure (% of current health expenditure),Health: Health systems,0.129
-SH.XPD.GHED.CH.ZS,4540,193,2000,2023,0.6153429113580916,Domestic general government health expenditure (% of current health expenditure),Health: Health systems,0.129
-SH.XPD.GHED.GD.ZS,4540,193,2000,2023,0.6153429113580916,Domestic general government health expenditure (% of GDP),Health: Health systems,0.129
-SH.XPD.CHEX.GD.ZS,4540,193,2000,2023,0.6153429113580916,Current health expenditure (% of GDP),Health: Health systems,0.129
-SH.XPD.GHED.GE.ZS,4540,193,2000,2023,0.6153429113580916,Domestic general government health expenditure (% of general government expenditure),Health: Health systems,0.129
+SH.XPD.PVTD.CH.ZS,4540,193,2000,2023,0.6153429113580916,Domestic private health expenditure (% of current health expenditure),Health: Health systems,0.13
+SH.XPD.OOPC.CH.ZS,4540,193,2000,2023,0.6153429113580916,Out-of-pocket expenditure (% of current health expenditure),Health: Health systems,0.13
+SH.XPD.GHED.CH.ZS,4540,193,2000,2023,0.6153429113580916,Domestic general government health expenditure (% of current health expenditure),Health: Health systems,0.13
+SH.XPD.GHED.GD.ZS,4540,193,2000,2023,0.6153429113580916,Domestic general government health expenditure (% of GDP),Health: Health systems,0.13
+SH.XPD.CHEX.GD.ZS,4540,193,2000,2023,0.6153429113580916,Current health expenditure (% of GDP),Health: Health systems,0.13
+SH.XPD.GHED.GE.ZS,4540,193,2000,2023,0.6153429113580916,Domestic general government health expenditure (% of general government expenditure),Health: Health systems,0.13
 SH.XPD.CHEX.PP.CD,4539,193,2000,2023,0.6152073732718893,"Current health expenditure per capita, PPP (current international $)",Health: Health systems,0.13
 SH.XPD.OOPC.PP.CD,4539,193,2000,2023,0.6152073732718893,"Out-of-pocket expenditure per capita, PPP (current international $)",Health: Health systems,0.13
 SH.XPD.GHED.PP.CD,4539,193,2000,2023,0.6152073732718893,"Domestic general government health expenditure per capita, PPP (current international $)",Health: Health systems,0.13
@@ -620,17 +620,17 @@ SH.XPD.PVTD.PC.CD,4537,193,2000,2023,0.6149362970994849,Domestic private health 
 SH.XPD.GHED.PC.CD,4537,193,2000,2023,0.6149362970994849,Domestic general government health expenditure per capita (current US$),Health: Health systems,0.13
 SH.XPD.CHEX.PC.CD,4537,193,2000,2023,0.6149362970994849,Current health expenditure per capita (current US$),Health: Health systems,0.13
 SH.XPD.OOPC.PC.CD,4537,193,2000,2023,0.6149362970994849,Out-of-pocket expenditure per capita (current US$),Health: Health systems,0.13
-DC.DAC.CANL.CD,4536,167,1990,2023,0.6148007590132827,"Net bilateral aid flows from DAC donors, Canada (current US$)",Economic Policy & Debt: Official development assistance,0.381
+DC.DAC.CANL.CD,4536,167,1990,2023,0.6148007590132827,"Net bilateral aid flows from DAC donors, Canada (current US$)",Economic Policy & Debt: Official development assistance,0.382
 NY.ADJ.ICTR.GN.ZS,4529,178,1990,2021,0.6138519924098672,"Adjusted savings, gross savings (% of GNI)",Economic Policy & Debt: National accounts: Adjusted savings & income,0.292
 ST.INT.TVLX.CD,4523,194,1995,2020,0.6130387638926539,"International tourism, expenditures for travel items (current US$)",Private Sector & Trade: Travel & tourism,0.218
-NY.ADJ.NNAT.CD,4510,177,1990,2021,0.611276768772025,"Adjusted savings, net national savings (current US$)",Economic Policy & Debt: National accounts: Adjusted savings & income,0.295
-NY.ADJ.NNAT.GN.ZS,4510,177,1990,2021,0.611276768772025,"Adjusted savings, net national savings (% of GNI)",Economic Policy & Debt: National accounts: Adjusted savings & income,0.295
+NY.ADJ.NNAT.CD,4510,177,1990,2021,0.611276768772025,"Adjusted savings, net national savings (current US$)",Economic Policy & Debt: National accounts: Adjusted savings & income,0.294
+NY.ADJ.NNAT.GN.ZS,4510,177,1990,2021,0.611276768772025,"Adjusted savings, net national savings (% of GNI)",Economic Policy & Debt: National accounts: Adjusted savings & income,0.294
 SM.POP.ASYS.EO,4501,205,2000,2023,0.610056925996205,Asylum-seekers by country or territory of origin,Social Protection & Labor: Migration,0.14
-DC.DAC.USAL.CD,4498,171,1990,2023,0.6096503117375983,"Net bilateral aid flows from DAC donors, United States (current US$)",Economic Policy & Debt: Official development assistance,0.36
+DC.DAC.USAL.CD,4498,171,1990,2023,0.6096503117375983,"Net bilateral aid flows from DAC donors, United States (current US$)",Economic Policy & Debt: Official development assistance,0.361
 SH.IMM.HEPB,4492,189,1990,2023,0.6088370832203849,"Immunization, HepB3 (% of one-year-old children)",Health: Disease prevention,0.237
 EG.EGY.PRIM.PP.KD,4486,201,2000,2022,0.6080238547031716,Energy intensity level of primary energy (MJ/$2021 PPP GDP),Environment: Energy production & use,0.085
 NY.GNP.PCAP.KD,4484,203,1990,2023,0.6077527785307671,GNI per capita (constant 2015 US$),Economic Policy & Debt: National accounts: US$ at constant 2015 prices: Aggregate indicators,0.317
-EG.IMP.CONS.ZS,4478,145,1990,2023,0.6069395500135538,"Energy imports, net (% of energy use)",Environment: Energy production & use,0.382
+EG.IMP.CONS.ZS,4478,145,1990,2023,0.6069395500135538,"Energy imports, net (% of energy use)",Environment: Energy production & use,0.381
 NY.GNP.PCAP.KD.ZG,4463,172,1990,2023,0.6049064787205205,GNI per capita (annual % growth),Economic Policy & Debt: National accounts: Growth rates,0.323
 SH.TBS.CURE.ZS,4462,209,2000,2023,0.6047709406343182,Tuberculosis treatment success rate (% of new cases),Health: Disease prevention,0.141
 NY.GNP.MKTP.KD,4451,203,1990,2023,0.6032800216860937,GNI (constant 2015 US$),Economic Policy & Debt: National accounts: US$ at constant 2015 prices: Aggregate indicators,0.322
@@ -649,7 +649,7 @@ EN.GHG.CO2.LU.DF.MT.CE.AR5,4360,183,2000,2023,0.5909460558416915,Carbon dioxide 
 SH.H2O.BASW.UR.ZS,4360,184,2000,2023,0.5909460558416915,"People using at least basic drinking water services, urban (% of urban population)",Health: Disease prevention,0.162
 SE.SEC.ENRL.GC,4342,210,1990,2019,0.5885063702900515,"Secondary education, general pupils",Education: Participation,0.374
 IQ.SPI.PIL1,4340,217,2004,2023,0.5882352941176471,Statistical performance indicators (SPI): Pillar 1 data use score (scale 0-100),Public Sector: Policy & institutions,0.182
-BX.TRF.PWKR.CD,4302,178,1990,2023,0.5830848468419626,"Personal transfers, receipts (current US$, BoP)",Economic Policy & Debt: Balance of payments: Current account: Transfers,0.336
+BX.TRF.PWKR.CD,4302,178,1990,2023,0.5830848468419626,"Personal transfers, receipts (current US$, BoP)",Economic Policy & Debt: Balance of payments: Current account: Transfers,0.335
 SH.STA.BASS.UR.ZS,4292,182,2000,2023,0.5817294659799404,"People using at least basic sanitation services, urban (% of urban population)",Health: Disease prevention,0.174
 SH.STA.ODFC.UR.ZS,4291,182,2000,2023,0.5815939278937381,"People practicing open defecation, urban (% of urban population)",Health: Risk factors,0.174
 EN.GHG.ALL.LU.MT.CE.AR5,4224,176,2000,2023,0.5725128761181892,Total greenhouse gas emissions including LULUCF (Mt CO2e),Environment: Emissions,0.189
@@ -667,15 +667,15 @@ SH.H2O.BASW.RU.ZS,4099,174,2000,2023,0.5555706153429114,"People using at least b
 IQ.SPI.PIL3,4085,215,2005,2023,0.5536730821360802,Statistical performance indicators (SPI): Pillar 3 data products score  (scale 0-100),Public Sector: Policy & institutions,0.234
 NY.ADJ.SVNG.CD,4081,160,1990,2021,0.5531309297912713,"Adjusted net savings, including particulate emission damage (current US$)",Economic Policy & Debt: National accounts: Adjusted savings & income,0.365
 NY.ADJ.SVNG.GN.ZS,4081,160,1990,2021,0.5531309297912713,"Adjusted net savings, including particulate emission damage (% of GNI)",Economic Policy & Debt: National accounts: Adjusted savings & income,0.365
-SH.STA.SUIC.P5,4070,185,2000,2021,0.5516400108430469,"Suicide mortality rate (per 100,000 population)",Health: Mortality,0.147
-SH.STA.POIS.P5.MA,4070,185,2000,2021,0.5516400108430469,"Mortality rate attributed to unintentional poisoning, male (per 100,000 male population)",Health: Mortality,0.147
-SH.STA.SUIC.FE.P5,4070,185,2000,2021,0.5516400108430469,"Suicide mortality rate, female (per 100,000 female population)",Health: Mortality,0.147
-SH.STA.POIS.P5,4070,185,2000,2021,0.5516400108430469,"Mortality rate attributed to unintentional poisoning (per 100,000 population)",Health: Mortality,0.147
-SH.STA.POIS.P5.FE,4070,185,2000,2021,0.5516400108430469,"Mortality rate attributed to unintentional poisoning, female (per 100,000 female population)",Health: Mortality,0.147
-SH.STA.SUIC.MA.P5,4070,185,2000,2021,0.5516400108430469,"Suicide mortality rate, male (per 100,000 male population)",Health: Mortality,0.147
-SH.DYN.NCOM.FE.ZS,4070,185,2000,2021,0.5516400108430469,"Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70, female (%)",Health: Mortality,0.147
-SH.DYN.NCOM.MA.ZS,4070,185,2000,2021,0.5516400108430469,"Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70, male (%)",Health: Mortality,0.147
-SH.DYN.NCOM.ZS,4070,185,2000,2021,0.5516400108430469,"Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70 (%)",Health: Mortality,0.147
+SH.STA.SUIC.P5,4070,185,2000,2021,0.5516400108430469,"Suicide mortality rate (per 100,000 population)",Health: Mortality,0.148
+SH.STA.POIS.P5.MA,4070,185,2000,2021,0.5516400108430469,"Mortality rate attributed to unintentional poisoning, male (per 100,000 male population)",Health: Mortality,0.148
+SH.STA.SUIC.FE.P5,4070,185,2000,2021,0.5516400108430469,"Suicide mortality rate, female (per 100,000 female population)",Health: Mortality,0.148
+SH.STA.POIS.P5,4070,185,2000,2021,0.5516400108430469,"Mortality rate attributed to unintentional poisoning (per 100,000 population)",Health: Mortality,0.148
+SH.STA.POIS.P5.FE,4070,185,2000,2021,0.5516400108430469,"Mortality rate attributed to unintentional poisoning, female (per 100,000 female population)",Health: Mortality,0.148
+SH.STA.SUIC.MA.P5,4070,185,2000,2021,0.5516400108430469,"Suicide mortality rate, male (per 100,000 male population)",Health: Mortality,0.148
+SH.DYN.NCOM.FE.ZS,4070,185,2000,2021,0.5516400108430469,"Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70, female (%)",Health: Mortality,0.148
+SH.DYN.NCOM.MA.ZS,4070,185,2000,2021,0.5516400108430469,"Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70, male (%)",Health: Mortality,0.148
+SH.DYN.NCOM.ZS,4070,185,2000,2021,0.5516400108430469,"Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70 (%)",Health: Mortality,0.148
 VC.IHR.PSRC.P5,4065,196,1990,2023,0.5509623204120357,"Intentional homicides (per 100,000 people)",Public Sector: Conflict & fragility,0.39
 FR.INR.DPST,4032,151,1990,2023,0.5464895635673624,Deposit interest rate (%),Financial Sector: Interest rates,0.399
 NY.ADJ.NNTY.PC.KD,4023,179,1990,2021,0.5452697207915425,Adjusted net national income per capita (constant 2015 US$),Economic Policy & Debt: National accounts: Adjusted savings & income,0.356
@@ -685,9 +685,9 @@ EN.GHG.CO2.LU.OS.MT.CE.AR5,4013,184,2000,2023,0.5439143399295202,Carbon dioxide 
 SH.STA.BASS.RU.ZS,4010,171,2000,2023,0.5435077256709135,"People using at least basic sanitation services, rural (% of rural population)",Health: Disease prevention,0.228
 SE.PRM.CMPT.ZS,4005,199,1990,2023,0.5428300352399024,"Primary completion rate, total (% of relevant age group)",Education: Outcomes,0.381
 SE.XPD.TOTL.GD.ZS,3996,199,1990,2023,0.5416101924640824,"Government expenditure on education, total (% of GDP)",Education: Inputs,0.374
-NY.ADJ.NNTY.KD,3992,179,1990,2021,0.5410680401192736,Adjusted net national income (constant 2015 US$),Economic Policy & Debt: National accounts: Adjusted savings & income,0.36
+NY.ADJ.NNTY.KD,3992,179,1990,2021,0.5410680401192736,Adjusted net national income (constant 2015 US$),Economic Policy & Debt: National accounts: Adjusted savings & income,0.361
 NY.ADJ.NNTY.KD.ZG,3989,161,1990,2021,0.5406614258606669,Adjusted net national income (annual % growth),Economic Policy & Debt: National accounts: Adjusted savings & income,0.363
-SH.XPD.EHEX.CH.ZS,3979,181,2000,2023,0.5393060449986447,External health expenditure (% of current health expenditure),Health: Health systems,0.239
+SH.XPD.EHEX.CH.ZS,3979,181,2000,2023,0.5393060449986447,External health expenditure (% of current health expenditure),Health: Health systems,0.24
 SH.XPD.EHEX.PP.CD,3978,181,2000,2023,0.5391705069124424,"External health expenditure per capita, PPP (current international $)",Health: Health systems,0.24
 SH.STA.ODFC.RU.ZS,3977,171,2000,2023,0.5390349688262401,"People practicing open defecation, rural (% of rural population)",Health: Risk factors,0.234
 SH.XPD.EHEX.PC.CD,3976,181,2000,2023,0.538899430740038,External health expenditure per capita (current US$),Health: Health systems,0.24
@@ -703,19 +703,19 @@ SH.ALC.PCAP.MA.LI,3891,187,2000,2020,0.527378693412849,"Total alcohol consumptio
 SH.ALC.PCAP.FE.LI,3891,187,2000,2020,0.527378693412849,"Total alcohol consumption per capita, female (liters of pure alcohol, projected estimates, female 15+ years of age)",Health: Risk factors,0.185
 SH.ALC.PCAP.LI,3891,187,2000,2020,0.527378693412849,"Total alcohol consumption per capita (liters of pure alcohol, projected estimates, 15+ years of age)",Health: Risk factors,0.185
 TT.PRI.MRCH.XD.WD,3890,207,2000,2023,0.5272431553266468,Net barter terms of trade index (2015 = 100),Trade,0.271
-SH.STA.STNT.ME.MA.ZS,3888,162,2000,2023,0.5269720791542424,"Prevalence of stunting, height for age, male (modeled estimate, % of children under 5)",Health: Nutrition,0.253
-SH.STA.STNT.ME.FE.ZS,3888,162,2000,2023,0.5269720791542424,"Prevalence of stunting, height for age, female (modeled estimate, % of children under 5)",Health: Nutrition,0.253
-SH.STA.STNT.ME.ZS,3888,162,2000,2023,0.5269720791542424,"Prevalence of stunting, height for age (modeled estimate, % of children under 5)",Health: Nutrition,0.253
+SH.STA.STNT.ME.MA.ZS,3888,162,2000,2023,0.5269720791542424,"Prevalence of stunting, height for age, male (modeled estimate, % of children under 5)",Health: Nutrition,0.254
+SH.STA.STNT.ME.FE.ZS,3888,162,2000,2023,0.5269720791542424,"Prevalence of stunting, height for age, female (modeled estimate, % of children under 5)",Health: Nutrition,0.254
+SH.STA.STNT.ME.ZS,3888,162,2000,2023,0.5269720791542424,"Prevalence of stunting, height for age (modeled estimate, % of children under 5)",Health: Nutrition,0.254
 TM.VAL.MRCH.XD.WD,3876,205,2005,2023,0.5253456221198156,Import value index (2015 = 100),Trade,0.274
 TX.VAL.MRCH.XD.WD,3876,205,2005,2023,0.5253456221198156,Export value index (2015 = 100),Trade,0.274
 TM.QTY.MRCH.XD.WD,3871,205,2005,2023,0.5246679316888045,Import volume index (2015 = 100),Trade,0.275
 TX.QTY.MRCH.XD.WD,3871,205,2005,2023,0.5246679316888045,Export volume index (2015 = 100),Trade,0.275
 SE.ENR.PRSC.FM.ZS,3857,201,1990,2022,0.5227703984819735,"School enrollment, primary and secondary (gross), gender parity index (GPI)",Education: Participation,0.398
 SE.PRM.UNER,3848,203,1990,2023,0.5215505557061534,"Children out of school, primary",Education: Participation,0.388
-SM.POP.ASYS.EA,3833,184,2000,2023,0.5195174844131201,Asylum-seekers by country or territory of asylum,Social Protection & Labor: Migration,0.27
+SM.POP.ASYS.EA,3833,184,2000,2023,0.5195174844131201,Asylum-seekers by country or territory of asylum,Social Protection & Labor: Migration,0.271
 SE.PRM.UNER.ZS,3826,203,1990,2023,0.5185687178097045,Children out of school (% of primary school age),Education: Participation,0.392
 SN.ITK.DEFC.ZS,3825,168,2001,2023,0.5184331797235023,Prevalence of undernourishment (% of population),Health: Nutrition,0.268
-TX.VAL.ICTG.ZS.UN,3822,191,2000,2023,0.5180265654648957,ICT goods exports (% of total goods exports),Infrastructure: Communications,0.266
+TX.VAL.ICTG.ZS.UN,3822,191,2000,2023,0.5180265654648957,ICT goods exports (% of total goods exports),Infrastructure: Communications,0.267
 SE.PRM.CMPT.FE.ZS,3816,196,1990,2023,0.5172133369476823,"Primary completion rate, female (% of relevant age group)",Education: Outcomes,0.395
 SE.PRM.CMPT.MA.ZS,3816,196,1990,2023,0.5172133369476823,"Primary completion rate, male (% of relevant age group)",Education: Outcomes,0.395
 SH.ANM.CHLD.ZS,3800,190,2000,2019,0.5150447275684468,Prevalence of anemia among children (% of children ages 6-59 months),Health: Nutrition,0.204
@@ -734,17 +734,17 @@ TM.TAX.TCOM.SM.AR.ZS,3749,188,1990,2022,0.5081322851721334,"Tariff rate, applied
 TM.TAX.TCOM.WM.AR.ZS,3749,188,1990,2022,0.5081322851721334,"Tariff rate, applied, weighted mean, primary products (%)",Trade,0.334
 TM.TAX.MRCH.SM.AR.ZS,3749,188,1990,2022,0.5081322851721334,"Tariff rate, applied, simple mean, all products (%)",Trade,0.334
 ST.INT.TRNX.CD,3709,185,1995,2020,0.5027107617240445,"International tourism, expenditures for passenger transport items (current US$)",Private Sector & Trade: Travel & tourism,0.351
-SH.STA.TRAF.P5,3669,190,2000,2019,0.49728923827595556,"Mortality caused by road traffic injury (per 100,000 population)",Health: Mortality,0.231
+SH.STA.TRAF.P5,3669,190,2000,2019,0.49728923827595556,"Mortality caused by road traffic injury (per 100,000 population)",Health: Mortality,0.232
 SH.H2O.SMDW.ZS,3568,151,2000,2023,0.48359989156953104,People using safely managed drinking water services (% of population),Health: Disease prevention,0.315
 SL.UEM.NEET.FE.ME.ZS,3549,187,2005,2023,0.4810246679316888,"Share of youth not in education, employment or training, female (% of female youth population) (modeled ILO estimate)",Social Protection & Labor: Unemployment,0.334
 SL.UEM.NEET.MA.ME.ZS,3549,187,2005,2023,0.4810246679316888,"Share of youth not in education, employment or training, male (% of male youth population)  (modeled ILO estimate)",Social Protection & Labor: Unemployment,0.334
 SL.UEM.NEET.ME.ZS,3549,187,2005,2023,0.4810246679316888,"Share of youth not in education, employment or training, total (% of youth population)  (modeled ILO estimate)",Social Protection & Labor: Unemployment,0.334
-FB.CBK.BRCH.P5,3502,187,2004,2023,0.47465437788018433,"Commercial bank branches (per 100,000 adults)",Financial Sector: Access,0.335
+FB.CBK.BRCH.P5,3502,187,2004,2023,0.47465437788018433,"Commercial bank branches (per 100,000 adults)",Financial Sector: Access,0.334
 ST.INT.TRNR.CD,3434,172,1995,2020,0.46543778801843316,"International tourism, receipts for passenger transport items (current US$)",Private Sector & Trade: Travel & tourism,0.399
 SH.STA.SMSS.ZS,3428,146,2000,2023,0.46462455950121984,People using safely managed sanitation services (% of population),Health: Disease prevention,0.342
 FB.ATM.TOTL.P5,3356,191,2004,2023,0.4548658172946598,"Automated teller machines (ATMs) (per 100,000 adults)",Financial Sector: Access,0.367
 SH.HIV.ARTC.ZS,3331,142,2000,2023,0.45147736513960424,Antiretroviral therapy coverage (% of people living with HIV),Health: Risk factors,0.361
-SH.STA.BRTW.ZS,3297,157,2000,2020,0.4468690702087287,Low-birthweight babies (% of births),Health: Nutrition,0.309
+SH.STA.BRTW.ZS,3297,157,2000,2020,0.4468690702087287,Low-birthweight babies (% of births),Health: Nutrition,0.31
 TM.TAX.TCOM.BC.ZS,3292,161,1995,2022,0.44619137977771756,"Binding coverage, primary products (%)",Trade,0.399
 TM.TAX.MANF.BC.ZS,3292,161,1995,2022,0.44619137977771756,"Binding coverage, manufactured products (%)",Trade,0.399
 TM.TAX.MRCH.BC.ZS,3292,161,1995,2022,0.44619137977771756,"Binding coverage, all products (%)",Trade,0.399

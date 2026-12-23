@@ -1,0 +1,21 @@
+outcome,fold,model,alpha,nonzero_coefficients
+Life expectancy (years),0,"Ridge, drivers",162.3776739188721,12
+Life expectancy (years),0,"Lasso, all predictors",0.0765707372226518,87
+Life expectancy (years),1,"Ridge, drivers",162.3776739188721,12
+Life expectancy (years),1,"Lasso, all predictors",0.11864529463458416,69
+Life expectancy (years),2,"Ridge, drivers",162.3776739188721,12
+Life expectancy (years),2,"Lasso, all predictors",0.07594327763151079,94
+Life expectancy (years),3,"Ridge, drivers",297.63514416313194,12
+Life expectancy (years),3,"Lasso, all predictors",0.1344964900339498,62
+Life expectancy (years),4,"Ridge, drivers",162.3776739188721,12
+Life expectancy (years),4,"Lasso, all predictors",0.07490715540127312,100
+Under-5 mortality (log),0,"Ridge, drivers",48.32930238571752,12
+Under-5 mortality (log),0,"Lasso, all predictors",0.012691861080852743,81
+Under-5 mortality (log),1,"Ridge, drivers",48.32930238571752,12
+Under-5 mortality (log),1,"Lasso, all predictors",0.01462500790336943,77
+Under-5 mortality (log),2,"Ridge, drivers",48.32930238571752,12
+Under-5 mortality (log),2,"Lasso, all predictors",0.016851875204968628,61
+Under-5 mortality (log),3,"Ridge, drivers",48.32930238571752,12
+Under-5 mortality (log),3,"Lasso, all predictors",0.00705543205457486,104
+Under-5 mortality (log),4,"Ridge, drivers",48.32930238571752,12
+Under-5 mortality (log),4,"Lasso, all predictors",0.02101216337816192,55

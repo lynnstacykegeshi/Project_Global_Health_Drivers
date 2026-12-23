@@ -16,8 +16,9 @@ oecd_regional_life_expectancy,sex total only,48187
 oecd_regional_life_expectancy,rows with a value,48187
 oecd_regional_life_expectancy,implausible life expectancy removed,48174
 oecd_regional_life_expectancy,duplicates removed,48174
-wdi,"panel rows, 2000-2021",4774
-wdi,panel rows kept after row filter,4289
+wdi,panel rows after removing implausible country-years,7376
+wdi,"panel rows, 2000-2021",4772
+wdi,panel rows kept after row filter,4287
 wdi,indicators kept after window filter,750
 oecd_regional_health_status,"rows kept, up to 2020",250011
 oecd_regional_life_expectancy,"rows kept, up to 2020",43845

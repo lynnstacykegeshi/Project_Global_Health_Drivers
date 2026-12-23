@@ -1,0 +1,202 @@
+Country Code,set,Income Group
+TKM,train,Upper middle income
+UKR,train,Upper middle income
+IRL,train,High income
+FSM,train,Upper middle income
+ECU,train,Upper middle income
+SRB,train,Upper middle income
+CPV,train,Upper middle income
+SYR,train,Low income
+TTO,train,High income
+GAB,train,Upper middle income
+YEM,train,Low income
+SUR,train,Upper middle income
+VCT,train,Upper middle income
+SEN,train,Lower middle income
+RWA,train,Low income
+PRT,train,High income
+NRU,train,High income
+ZWE,train,Lower middle income
+BDI,train,Low income
+TUV,train,Upper middle income
+SMR,train,High income
+CHL,train,High income
+BOL,train,Lower middle income
+MDG,train,Low income
+NAM,train,Lower middle income
+POL,train,High income
+BRA,train,Upper middle income
+BRN,train,High income
+MDA,train,Upper middle income
+DJI,train,Lower middle income
+UZB,train,Lower middle income
+DMA,train,Upper middle income
+LVA,train,High income
+COL,train,Upper middle income
+IND,train,Lower middle income
+SYC,train,High income
+SVN,train,High income
+PYF,train,High income
+URY,train,High income
+AGO,train,Lower middle income
+XKX,train,Upper middle income
+KHM,train,Lower middle income
+LSO,train,Lower middle income
+CYP,train,High income
+NLD,train,High income
+MKD,train,Upper middle income
+ERI,train,Low income
+USA,train,High income
+SDN,train,Low income
+GBR,train,High income
+EGY,train,Lower middle income
+AUS,train,High income
+NPL,train,Lower middle income
+TUR,train,Upper middle income
+PRI,train,High income
+SSD,train,Low income
+GRC,train,High income
+MLT,train,High income
+UGA,train,Low income
+ZAF,train,Upper middle income
+MYS,train,Upper middle income
+KOR,train,High income
+ETH,train,Low income
+LTU,train,High income
+TLS,train,Lower middle income
+PAK,train,Lower middle income
+FIN,train,High income
+MDV,train,Upper middle income
+CZE,train,High income
+ISR,train,High income
+BFA,train,Low income
+BEN,train,Lower middle income
+TUN,train,Lower middle income
+ROU,train,High income
+SLE,train,Low income
+GEO,train,Upper middle income
+ISL,train,High income
+IRN,train,Upper middle income
+MAR,train,Lower middle income
+CRI,train,High income
+AUT,train,High income
+VEN,train,Lower middle income
+KAZ,train,Upper middle income
+NIC,train,Lower middle income
+BEL,train,High income
+CAF,train,Low income
+TZA,train,Lower middle income
+CAN,train,High income
+LBN,train,Lower middle income
+AFG,train,Low income
+VNM,train,Upper middle income
+ITA,train,High income
+BGR,train,High income
+LAO,train,Lower middle income
+GIN,train,Lower middle income
+IDN,train,Upper middle income
+OMN,train,High income
+COD,train,Low income
+MOZ,train,Low income
+SWZ,train,Lower middle income
+FRA,train,High income
+ARG,train,Upper middle income
+LKA,train,Upper middle income
+NOR,train,High income
+SLV,train,Upper middle income
+CIV,train,Lower middle income
+MHL,train,Upper middle income
+QAT,train,High income
+CHN,train,Upper middle income
+BGD,train,Lower middle income
+NCL,train,High income
+KWT,train,High income
+ATG,train,High income
+ALB,train,Upper middle income
+BHS,train,High income
+LUX,train,High income
+ESP,train,High income
+ABW,train,High income
+ZMB,train,Lower middle income
+SOM,train,Low income
+BLR,train,Upper middle income
+DZA,train,Upper middle income
+GHA,train,Lower middle income
+BIH,train,Upper middle income
+HRV,train,High income
+PHL,train,Upper middle income
+BMU,train,High income
+MMR,train,Lower middle income
+JPN,train,High income
+HUN,train,High income
+WSM,train,Upper middle income
+STP,train,Lower middle income
+KGZ,train,Lower middle income
+BHR,train,High income
+AZE,train,Upper middle income
+RUS,train,High income
+HND,train,Lower middle income
+KIR,train,Lower middle income
+NZL,train,High income
+MRT,train,Lower middle income
+LBR,train,Low income
+LBY,train,Upper middle income
+HTI,train,Lower middle income
+ARM,train,Upper middle income
+TON,train,Upper middle income
+PNG,train,Lower middle income
+MUS,train,Upper middle income
+GNB,train,Low income
+GUY,train,High income
+CYM,train,High income
+BWA,train,Upper middle income
+GTM,train,Upper middle income
+MLI,train,Low income
+SVK,train,High income
+FJI,train,Upper middle income
+MNG,train,Upper middle income
+IRQ,train,Upper middle income
+THA,train,Upper middle income
+TGO,train,Lower middle income
+BRB,train,High income
+CHE,test,High income
+KEN,test,Lower middle income
+MEX,test,Upper middle income
+CMR,test,Lower middle income
+HKG,test,High income
+ARE,test,High income
+GNQ,test,Upper middle income
+VUT,test,Lower middle income
+MAC,test,High income
+GRD,test,Upper middle income
+MNE,test,Upper middle income
+NER,test,Low income
+PER,test,Upper middle income
+DOM,test,Upper middle income
+SWE,test,High income
+CUB,test,Upper middle income
+DEU,test,High income
+BLZ,test,Upper middle income
+AND,test,High income
+EST,test,High income
+PRY,test,Upper middle income
+GMB,test,Low income
+BTN,test,Lower middle income
+SLB,test,Lower middle income
+PSE,test,Lower middle income
+PRK,test,Low income
+NGA,test,Lower middle income
+LCA,test,Upper middle income
+JAM,test,Upper middle income
+KNA,test,High income
+COG,test,Lower middle income
+TCD,test,Low income
+TJK,test,Lower middle income
+SAU,test,High income
+PAN,test,High income
+MWI,test,Low income
+DNK,test,High income
+SGP,test,High income
+COM,test,Lower middle income
+JOR,test,Upper middle income
+PLW,test,High income
