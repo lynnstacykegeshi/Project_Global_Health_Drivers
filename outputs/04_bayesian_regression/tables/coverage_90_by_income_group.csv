@@ -1,0 +1,7 @@
+,Life expectancy (years),Life expectancy (years),Under-5 mortality (log),Under-5 mortality (log)
+,Bayesian regression,Gaussian process,Bayesian regression,Gaussian process
+Income Group,,,,
+Low income,0.787,0.77,0.815,0.885
+Lower middle income,0.875,0.909,0.925,0.947
+Upper middle income,0.809,0.709,0.794,0.778
+High income,0.879,0.712,0.846,0.634

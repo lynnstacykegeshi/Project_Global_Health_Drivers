@@ -1,0 +1,17 @@
+outcome,model,nominal,empirical
+Life expectancy (years),Bayesian regression,0.5,0.434
+Life expectancy (years),Bayesian regression,0.8,0.701
+Life expectancy (years),Bayesian regression,0.9,0.814
+Life expectancy (years),Bayesian regression,0.95,0.909
+Life expectancy (years),Gaussian process,0.5,0.395
+Life expectancy (years),Gaussian process,0.8,0.654
+Life expectancy (years),Gaussian process,0.9,0.778
+Life expectancy (years),Gaussian process,0.95,0.832
+Under-5 mortality (log),Bayesian regression,0.5,0.345
+Under-5 mortality (log),Bayesian regression,0.8,0.656
+Under-5 mortality (log),Bayesian regression,0.9,0.809
+Under-5 mortality (log),Bayesian regression,0.95,0.888
+Under-5 mortality (log),Gaussian process,0.5,0.383
+Under-5 mortality (log),Gaussian process,0.8,0.62
+Under-5 mortality (log),Gaussian process,0.9,0.712
+Under-5 mortality (log),Gaussian process,0.95,0.755

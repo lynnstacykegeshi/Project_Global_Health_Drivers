@@ -1,0 +1,13 @@
+outcome,model_a,model_b,mean_difference,low,high,share_a_better
+Life expectancy (years),Bayesian regression,"LightGBM, drivers",0.013,-0.801,0.832,0.496
+Life expectancy (years),Bayesian regression,"Ridge, drivers",0.003,-0.852,0.867,0.492
+Life expectancy (years),Gaussian process,Bayesian regression,-0.358,-0.68,-0.005,0.975
+Life expectancy (years),Gaussian process,"LightGBM, drivers",-0.345,-0.911,0.26,0.884
+Life expectancy (years),Bayesian regression,"Lasso, all predictors",1.16,0.619,1.682,0.0
+Life expectancy (years),"LightGBM, all predictors","Lasso, all predictors",0.342,-0.112,0.742,0.063
+Under-5 mortality (log),Bayesian regression,"LightGBM, drivers",-0.017,-0.093,0.05,0.659
+Under-5 mortality (log),Bayesian regression,"Ridge, drivers",-0.088,-0.162,-0.013,0.988
+Under-5 mortality (log),Gaussian process,Bayesian regression,0.031,-0.018,0.077,0.108
+Under-5 mortality (log),Gaussian process,"LightGBM, drivers",0.014,-0.044,0.068,0.304
+Under-5 mortality (log),Bayesian regression,"Lasso, all predictors",0.089,0.042,0.134,0.0
+Under-5 mortality (log),"LightGBM, all predictors","Lasso, all predictors",0.036,-0.013,0.084,0.075

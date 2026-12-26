@@ -1,0 +1,15 @@
+feature,mean,low_5,high_95
+HIV incidence (log1p),-2.051,-2.192,-1.915
+Tuberculosis incidence (log1p),-1.802,-1.938,-1.664
+Child anemia (%),-1.391,-1.558,-1.227
+Basic sanitation (%),-0.462,-0.85,-0.078
+Pandemic (2020-2021),-0.37,-0.447,-0.288
+Basic drinking water (%),-0.116,-0.308,0.064
+Secondary enrolment (%),0.061,-0.048,0.169
+Undernourishment (%),0.156,0.019,0.295
+DPT immunisation (%),0.537,0.427,0.644
+Year,0.544,0.469,0.623
+Electricity access (%),0.885,0.659,1.104
+UHC infectious disease index,1.02,0.626,1.437
+Health spending per capita (log),1.179,0.985,1.378
+"GDP per capita (PPP, log)",1.662,1.453,1.865

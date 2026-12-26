@@ -1,0 +1,3 @@
+pandemic,Median by income group and year,"Ridge, drivers","Lasso, all predictors","LightGBM, drivers","LightGBM, all predictors",Bayesian regression,Gaussian process
+2000-2019,5.28,3.68,2.46,3.66,2.84,3.64,3.24
+2020-2021,4.85,3.92,3.18,3.93,3.31,4.27,4.2

@@ -1,0 +1,9 @@
+,All test rows,Without 2020-2021,Without observed life expectancy below 40
+Median by income group and year,5.242,5.28,5.242
+"Ridge, drivers",3.699,3.676,3.699
+"Lasso, all predictors",2.537,2.462,2.537
+"LightGBM, drivers",3.687,3.662,3.687
+"LightGBM, all predictors",2.885,2.839,2.885
+Bayesian regression,3.7,3.637,3.7
+Gaussian process,3.34,3.24,3.34
+Rows,864.0,784.0,864.0

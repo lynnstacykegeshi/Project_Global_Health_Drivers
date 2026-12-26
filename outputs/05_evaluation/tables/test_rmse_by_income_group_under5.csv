@@ -1,0 +1,5 @@
+Income Group,Median by income group and year,"Ridge, drivers","Lasso, all predictors","LightGBM, drivers","LightGBM, all predictors",Bayesian regression,Gaussian process
+Low income,0.517,0.322,0.177,0.14,0.154,0.32,0.237
+Lower middle income,0.65,0.478,0.308,0.471,0.375,0.315,0.391
+Upper middle income,0.72,0.544,0.322,0.476,0.358,0.437,0.486
+High income,0.765,0.463,0.313,0.338,0.341,0.426,0.437

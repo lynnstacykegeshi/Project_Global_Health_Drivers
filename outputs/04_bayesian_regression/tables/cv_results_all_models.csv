@@ -1,0 +1,15 @@
+outcome,model,rmse,mae,r2,coverage_90,width_90
+Life expectancy (years),"Lasso, all predictors",2.754,2.018,0.901,,
+Life expectancy (years),"LightGBM, all predictors",2.889,2.157,0.891,,
+Life expectancy (years),Gaussian process,3.107,2.267,0.874,0.765,7.302
+Life expectancy (years),Bayesian regression,3.248,2.399,0.862,0.846,8.857
+Life expectancy (years),"LightGBM, drivers",3.829,2.713,0.808,,
+Life expectancy (years),"Ridge, drivers",4.075,2.928,0.783,,
+Life expectancy (years),Median by income group and year,5.399,4.019,0.619,,
+Under-5 mortality (log),"LightGBM, all predictors",0.306,0.232,0.926,,
+Under-5 mortality (log),"Lasso, all predictors",0.308,0.241,0.925,,
+Under-5 mortality (log),Bayesian regression,0.342,0.268,0.907,0.846,0.963
+Under-5 mortality (log),"LightGBM, drivers",0.371,0.286,0.891,,
+Under-5 mortality (log),Gaussian process,0.377,0.286,0.887,0.787,0.925
+Under-5 mortality (log),"Ridge, drivers",0.41,0.32,0.866,,
+Under-5 mortality (log),Median by income group and year,0.569,0.443,0.743,,

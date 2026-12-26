@@ -1,0 +1,5 @@
+outcome,model,rmse,mae,r2,coverage_90,width_90
+Life expectancy (years),Bayesian regression,3.248,2.399,0.862,0.846,8.857
+Life expectancy (years),Gaussian process,3.107,2.267,0.874,0.765,7.302
+Under-5 mortality (log),Bayesian regression,0.342,0.268,0.907,0.846,0.963
+Under-5 mortality (log),Gaussian process,0.377,0.286,0.887,0.787,0.925
