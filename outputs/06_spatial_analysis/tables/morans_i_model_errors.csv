@@ -1,0 +1,7 @@
+outcome,model,morans_i,expected,p_value,countries
+Life expectancy (years),"Lasso, all predictors",0.058,-0.006,0.154,159
+Life expectancy (years),"LightGBM, all predictors",0.095,-0.006,0.02,159
+Life expectancy (years),Bayesian regression,0.088,-0.006,0.039,159
+Under-5 mortality (log),"Lasso, all predictors",0.057,-0.007,0.172,153
+Under-5 mortality (log),"LightGBM, all predictors",0.061,-0.007,0.136,153
+Under-5 mortality (log),Bayesian regression,0.151,-0.007,0.002,153

@@ -1,0 +1,8 @@
+,Median by income group and year,"Ridge, drivers","Lasso, all predictors","LightGBM, drivers","LightGBM, all predictors",countries
+East Asia & Pacific,4.72,4.25,3.16,4.55,3.11,27
+Europe & Central Asia,3.7,3.05,2.7,2.9,2.89,42
+Latin America & Caribbean,5.22,2.65,2.97,3.01,2.85,25
+Middle East & North Africa,6.38,2.86,2.33,3.52,2.29,19
+North America,1.74,2.05,1.9,2.19,1.54,3
+South Asia,4.03,3.66,1.43,2.81,2.96,5
+Sub-Saharan Africa,10.12,6.98,4.97,7.53,7.15,38

@@ -1,0 +1,4 @@
+variable,morans_i,expected,p_value,countries
+"Life expectancy, 2019",0.697,-0.005,0.001,197
+"Under-5 mortality (log), 2019",0.742,-0.005,0.001,190
+"Change in life expectancy, 2019 to 2021",0.365,-0.005,0.001,195

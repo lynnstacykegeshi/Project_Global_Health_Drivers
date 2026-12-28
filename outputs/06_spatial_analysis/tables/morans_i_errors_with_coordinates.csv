@@ -1,0 +1,13 @@
+outcome,model,morans_i,expected,p_value,countries
+Life expectancy (years),"Lasso, all predictors",0.064,-0.006,0.122,159
+Life expectancy (years),"Lasso, all + coordinates",0.038,-0.006,0.33,159
+Life expectancy (years),"LightGBM, all predictors",0.083,-0.006,0.04,159
+Life expectancy (years),"LightGBM, all + coordinates",0.09,-0.006,0.029,159
+Life expectancy (years),"Gaussian process, drivers",0.382,-0.006,0.001,159
+Life expectancy (years),"Gaussian process, drivers + coordinates",0.076,-0.006,0.054,159
+Under-5 mortality (log),"Lasso, all predictors",0.052,-0.007,0.2,153
+Under-5 mortality (log),"Lasso, all + coordinates",0.053,-0.007,0.192,153
+Under-5 mortality (log),"LightGBM, all predictors",0.076,-0.007,0.064,153
+Under-5 mortality (log),"LightGBM, all + coordinates",0.058,-0.007,0.159,153
+Under-5 mortality (log),"Gaussian process, drivers",0.239,-0.007,0.001,153
+Under-5 mortality (log),"Gaussian process, drivers + coordinates",0.005,-0.007,0.82,153
